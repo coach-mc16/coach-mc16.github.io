@@ -105,6 +105,32 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 .edu{margin-top:22px;font-size:14px;color:var(--muted)}
 .edu b{color:var(--ink);letter-spacing:.04em}
 
+
+/* proof */
+.proof{scroll-margin-top:64px}
+.proof h2{margin-bottom:12px}
+.proof .intro{font-size:16px;color:var(--muted);max-width:62ch;margin-bottom:34px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.shot{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;text-align:left;border:0;font:inherit;color:inherit;cursor:zoom-in;padding:0;transition:transform .15s,box-shadow .15s}
+.shot:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.18)}
+.shot:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:left top;border-bottom:1px solid #e3e8f6;background:#f4f6fc}
+.shot .cap{padding:16px 20px 20px}
+.shot .tag{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--blue)}
+.shot h3{font-size:17px;font-weight:800;line-height:1.25;margin:4px 0 6px;letter-spacing:-.01em}
+.shot p{font-size:13px;color:var(--muted);line-height:1.5}
+.shot.feature{grid-column:span 3;flex-direction:row}
+.shot.feature img{width:62%;aspect-ratio:auto;border-bottom:0;border-right:1px solid #e3e8f6}
+.shot.feature .cap{display:flex;flex-direction:column;justify-content:center;padding:28px}
+.shot.feature h3{font-size:clamp(22px,2.6vw,30px)}
+.shot.feature p{font-size:15px}
+.note{font-size:12px;color:var(--muted);margin-top:22px;max-width:80ch}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(15,23,41,.92);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:12px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:calc(100vh - 110px);border-radius:10px;background:#fff}
+.lb .lbcap{color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;text-align:center}
+.lb button{position:absolute;top:16px;right:20px;background:var(--lime);color:var(--navy);border:0;border-radius:999px;font:800 12px var(--font);letter-spacing:.06em;padding:10px 16px;cursor:pointer}
+
 /* contact */
 .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .contact h1{font-size:clamp(38px,6vw,64px);margin-bottom:22px}
@@ -121,12 +147,17 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 @media (max-width:860px){
   .hero .grid,.profile .grid,.contact .grid,.two{grid-template-columns:1fr}
   .cards{grid-template-columns:1fr 1fr}
+  .shots{grid-template-columns:1fr 1fr}
+  .shot.feature{grid-column:span 2;flex-direction:column}
+  .shot.feature img{width:100%;aspect-ratio:16/10;border-right:0;border-bottom:1px solid #e3e8f6}
   .photo{max-width:420px;transform:none;box-shadow:10px 10px 0 var(--navy2)}
   .tl .row{grid-template-columns:1fr;gap:4px}
   nav ul{gap:14px}
 }
 @media (max-width:560px){
   .cards{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr}
+  .shot.feature{grid-column:span 1}
   nav .logo{display:none}
   nav .wrap{justify-content:center}
   section{padding:56px 0}
@@ -138,7 +169,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 <nav><div class="wrap">
   <a class="logo" href="#top">COACH<span>MC</span></a>
   <ul>
-    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li>
+    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li>
     <li><a href="#brands">Brands</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -173,7 +204,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 <section class="light services" id="services"><div class="wrap">
   <h2>What I bring to your business.</h2>
   <div class="cards">
-    <a class="card" href="#work-1"><div class="num">01</div><h3>Paid social</h3><p>Meta &amp; TikTok Ads, hook testing, budget allocation, scaling, and health and wellness ad compliance.</p><span class="go">SEE THE WORK →</span></a>
+    <a class="card" href="#proof"><div class="num">01</div><h3>Paid social</h3><p>Meta &amp; TikTok Ads, hook testing, budget allocation, scaling, and health and wellness ad compliance.</p><span class="go">SEE THE PROOF →</span></a>
     <a class="card" href="#work-1"><div class="num">02</div><h3>AI creative</h3><p>Google Flow video ads, CapCut editing, short-form content and complete ad copy packages.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-3"><div class="num">03</div><h3>CRM &amp; automation</h3><p>GoHighLevel, Klaviyo and Botcake: SMS, email, chatbots and instant lead follow-up.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-1"><div class="num">04</div><h3>E-commerce &amp; web</h3><p>Shopify customization, product pages, bundles, SEO audits, HTML and PHP.</p><span class="go">SEE THE WORK →</span></a>
@@ -202,6 +233,30 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
       <div class="samples">Samples: coming soon</div></div></article>
   </div>
 </div></section>
+
+<section class="light proof" id="proof" style="padding-top:0"><div class="wrap">
+  <h2>Proof from <span class="blue">Ads Manager.</span></h2>
+  <p class="intro">Real screenshots from the Meta Ads Manager accounts I ran for a Philippine coffee e-commerce brand. Click any image to enlarge.</p>
+  <div class="shots">
+    <button type="button" class="shot feature" data-full="img/1-5m-100-sales-campaigns.jpg" data-cap="₱1.5M+ Meta-reported sales across 100+ sales campaigns"><img src="img/1-5m-100-sales-campaigns.jpg" alt="Meta Ads Manager screenshot: ₱1.5M+ Meta-reported sales across 100+ sales campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE / LIFETIME VIEW</div><h3>₱1.5M+ Meta-reported sales across 100+ sales campaigns</h3><p>Ad account sorted by purchases conversion value. Top campaign: ₱660,975 from 1,131 purchases at 3.57 ROAS on ₱185,312 spent.</p></div></button>
+    <button type="button" class="shot" data-full="img/coffeemax-sales-overview.jpg" data-cap="SIZE UP Coffee / Coffeemax: sales campaigns"><img src="img/coffeemax-sales-overview.jpg" alt="Meta Ads Manager screenshot: SIZE UP Coffee / Coffeemax: sales campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>SIZE UP Coffee / Coffeemax: sales campaigns</h3><p>Top campaign: ₱36,370 spent, 428 purchases, ₱255,994 conversion value, 7.04 ROAS.</p></div></button>
+    <button type="button" class="shot" data-full="img/size-up-herbal-coffee-2024.jpg" data-cap="SIZE UP Herbal Coffee: first scaling run"><img src="img/size-up-herbal-coffee-2024.jpg" alt="Meta Ads Manager screenshot: SIZE UP Herbal Coffee: first scaling run" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE / SEPT - NOV 2024</div><h3>SIZE UP Herbal Coffee: first scaling run</h3><p>Top campaigns at 3.5 to 4.5 ROAS with 124 to 169 purchases each, on ₱19K to ₱27K spend.</p></div></button>
+    <button type="button" class="shot" data-full="img/below-100k-sales.jpg" data-cap="Smaller account view"><img src="img/below-100k-sales.jpg" alt="Meta Ads Manager screenshot: Smaller account view" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>Smaller account view</h3><p>Three campaigns on this account. Best: 79 purchases, ₱43,924 conversion value at 3.68 ROAS.</p></div></button>
+    <button type="button" class="shot" data-full="img/1-6m-90-sales-campaigns.jpg" data-cap="₱1.6M+ Meta-reported sales, 90+ campaigns"><img src="img/1-6m-90-sales-campaigns.jpg" alt="Meta Ads Manager screenshot: ₱1.6M+ Meta-reported sales, 90+ campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>₱1.6M+ Meta-reported sales, 90+ campaigns</h3><p>Top campaign: ₱285,613 conversion value at 3.27 ROAS from 495 purchases.</p></div></button>
+    <button type="button" class="shot" data-full="img/1-6m-100-ecommerce-campaigns.jpg" data-cap="₱1.6M+ Meta-reported sales, 100+ campaigns"><img src="img/1-6m-100-ecommerce-campaigns.jpg" alt="Meta Ads Manager screenshot: ₱1.6M+ Meta-reported sales, 100+ campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>₱1.6M+ Meta-reported sales, 100+ campaigns</h3><p>Top campaign: ₱402,035 conversion value, 673 purchases at 2.88 ROAS.</p></div></button>
+    <button type="button" class="shot" data-full="img/coffeemax-sales-campaigns.jpg" data-cap="SIZE UP / Coffeemax: ROAS-ranked campaigns"><img src="img/coffeemax-sales-campaigns.jpg" alt="Meta Ads Manager screenshot: SIZE UP / Coffeemax: ROAS-ranked campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>SIZE UP / Coffeemax: ROAS-ranked campaigns</h3><p>Sorted by ROAS: best campaign 14.47 ROAS, with several 4 to 8 ROAS winners.</p></div></button>
+  </div>
+  <p class="note">Figures are Meta-reported (purchases conversion value, date range Nov 2023 to Dec 2026) in Philippine pesos. Results depend on product, offer and budget and do not guarantee the same outcome for other brands.</p>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer"><button type="button" id="lbx">CLOSE ✕</button><img alt=""><div class="lbcap"></div></div>
+<script>
+(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),c=lb.querySelector('.lbcap'),last;
+function close(){lb.classList.remove('open');if(last)last.focus()}
+document.querySelectorAll('.shot').forEach(function(b){b.addEventListener('click',function(){last=b;im.src=b.dataset.full;im.alt=b.dataset.cap;c.textContent=b.dataset.cap;lb.classList.add('open');document.getElementById('lbx').focus()})});
+lb.addEventListener('click',function(e){if(e.target!==im)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()})})();
+</script>
 
 <section class="dark brands" id="brands"><div class="wrap">
   <h2>Brands I <span class="lime">built myself.</span></h2>
