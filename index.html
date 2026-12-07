@@ -137,7 +137,7 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 .bar i.s{background:#8b9ac4}
 .pm{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
 .pm b{display:block;font-size:clamp(18px,2.4vw,24px);font-weight:800;margin-top:4px}
-.focus{font-size:14px;opacity:.9;margin-top:6px}
+.focus{font-size:14px;opacity:.9;margin-top:6px}.perf .pm+.focus{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.1)}
 .ah{font-size:18px;font-weight:800;margin:26px 0 12px}
 .main{display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.18);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in}
 .main:focus-visible,.th:focus-visible,.nav2 button:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
@@ -267,19 +267,20 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
     <h3 class="pt">Real Campaigns. Real Results.</h3>
     <p class="psub">Actual Meta Ads Manager performance across Philippine e-commerce campaigns.</p>
     <div class="pstats">
-      <div><span>Highest displayed ROAS</span><b class="g">14.47×</b></div>
-      <div><span>Top single campaign value (PH)</span><b>₱660,975</b></div>
-      <div><span>Top single campaign purchases</span><b>1,131</b></div>
-      <div><span>PH ad account screenshots</span><b>07</b></div>
+      <div><span>Total purchase value shown</span><b>₱6,452,979</b></div>
+      <div><span>Total amount spent</span><b>₱2,044,864</b></div>
+      <div><span>Total purchases</span><b>11,150</b></div>
+      <div><span>Blended ROAS</span><b class="g">3.16×</b></div>
     </div>
+    <p class="focus">Sum of 130 campaign rows visible across the 7 Ads Manager screenshots below (Maximum date range). Meta-reported purchase conversion value, not net revenue or profit.</p>
     <hr>
     <div class="prow"><span class="chip" id="cnt">Case study 01 / 07</span><span class="loc">Meta Ads • Philippines</span></div>
     <h3 class="ct" id="ctitle">E-commerce Sales & Scaling</h3>
     <div class="perf">
-      <div class="ph">▪ Campaign Performance <small id="cname"></small></div>
+      <div class="ph">▪ Ads Manager Totals <small id="cname"></small></div>
       <div class="bl"><span>Purchase conversion value</span><b id="bv"></b></div><div class="bar"><i id="barv" style="width:100%"></i></div>
       <div class="bl"><span>Amount spent</span><b id="bs"></b></div><div class="bar"><i id="bars" class="s"></i></div>
-      <div class="pm"><div><span>Purchases</span><b id="mp"></b></div><div><span>ROAS</span><b class="g" id="mr"></b></div><div><span>Cost / purchase</span><b id="mc"></b></div></div>
+      <div class="pm"><div><span>Purchases</span><b id="mp"></b></div><div><span>ROAS</span><b class="g" id="mr"></b></div><div><span>Cost / purchase</span><b id="mc"></b></div></div><p class="focus" id="ctop"></p>
     </div>
     <h4 class="ah">Actual Ads Manager Proof</h4>
     <button type="button" class="main" id="mainb" aria-label="Enlarge screenshot"><img id="mimg" src="img/ph-1.jpg" alt="Meta Ads Manager screenshot, Philippines e-commerce campaigns"></button>
@@ -306,12 +307,12 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer"><button type="button" id="lbx">CLOSE ✕</button><img alt=""><div class="lbcap"></div></div>
 <script>
-(function(){var D=[{"img": "ph-1", "title": "E-commerce Sales & Scaling", "camp": "JAN 15 CBO 800 SU COFFEE PH", "spent": 185312.21, "value": 660975, "purch": 1131, "roas": 3.57, "cpp": 163.85, "note": "Ad account, 100+ sales campaigns"}, {"img": "ph-2", "title": "Scaling Winners on CBO 800", "camp": "JAN 17 CBO 800 SU COFFEE PH", "spent": 87246.23, "value": 285613, "purch": 495, "roas": 3.27, "cpp": 176.26, "note": "Ad account, 90+ campaigns"}, {"img": "ph-3", "title": "Scaling Winners, Second Account", "camp": "JAN 09 CBO 800 SU MOKOH", "spent": 139536.38, "value": 402035, "purch": 673, "roas": 2.88, "cpp": 207.33, "note": "Ad account, 100+ e-commerce campaigns"}, {"img": "ph-4", "title": "Messaging Sales Campaign", "camp": "NEW MSGING CFMAX", "spent": 36370.03, "value": 255994, "purch": 428, "roas": 7.04, "cpp": 84.98, "note": "SIZE UP Coffee / Coffeemax"}, {"img": "ph-5", "title": "ROAS-Ranked Campaign Review", "camp": "SU PAGE 01 Sales Campaign", "spent": 3021.77, "value": 43728, "purch": 72, "roas": 14.47, "cpp": 41.97, "note": "Sorted by ROAS, small-budget test campaign"}, {"img": "ph-6", "title": "First Scaling Run, Sept to Nov 2024", "camp": "OCT 07 DUP SIZE UP MOKOH NEW VID", "spent": 26540.01, "value": 97834, "purch": 169, "roas": 3.69, "cpp": 157.04, "note": "SIZE UP Herbal Coffee"}, {"img": "ph-7", "title": "Smaller Account Results", "camp": "DEC 11 CBO 800 SU COFFEE PH", "spent": 11925.02, "value": 43924, "purch": 79, "roas": 3.68, "cpp": 150.95, "note": "Smaller ad account, 3 campaigns"}];var i=0;
+(function(){var D=[{"img": "ph-1", "title": "E-commerce Sales & Scaling", "n": 24, "tot": 105, "spent": 508015.81, "value": 1549561, "purch": 2648, "roas": 3.05, "cpp": 191.85, "top": "JAN 15 CBO 800 SU COFFEE PH", "tv": 660975, "tr": 3.57, "note": "Ad account, 105 sales campaigns"}, {"img": "ph-2", "title": "Scaling Winners on CBO 800", "n": 24, "tot": 92, "spent": 582223.63, "value": 1661046, "purch": 2855, "roas": 2.85, "cpp": 203.93, "top": "JAN 17 CBO 800 SU COFFEE PH", "tv": 285613, "tr": 3.27, "note": "Ad account, 92 campaigns"}, {"img": "ph-3", "title": "Scaling Winners, Second Account", "n": 24, "tot": 111, "spent": 582375.55, "value": 1609434, "purch": 2780, "roas": 2.76, "cpp": 209.49, "top": "JAN 09 CBO 800 SU MOKOH", "tv": 402035, "tr": 2.88, "note": "Ad account, 111 campaigns"}, {"img": "ph-4", "title": "Messaging Sales Campaign", "n": 20, "tot": 0, "spent": 95151.31, "value": 488520, "purch": 853, "roas": 5.13, "cpp": 111.55, "top": "NEW MSGING CFMAX", "tv": 255994, "tr": 7.04, "note": "SIZE UP Coffee / Coffeemax"}, {"img": "ph-5", "title": "ROAS-Ranked Campaign Review", "n": 24, "tot": 64, "spent": 164578.1, "value": 728418, "purch": 1300, "roas": 4.43, "cpp": 126.6, "top": "SU PAGE 01 Sales Campaign", "tv": 43728, "tr": 14.47, "note": "Sorted by ROAS, 64 campaigns"}, {"img": "ph-6", "title": "First Scaling Run, Sept to Nov 2024", "n": 11, "tot": 11, "spent": 97984.71, "value": 365687, "purch": 623, "roas": 3.73, "cpp": 157.28, "top": "OCT 07 DUP SIZE UP MOKOH NEW VID", "tv": 97834, "tr": 3.69, "note": "SIZE UP Herbal Coffee, all 11 campaigns shown"}, {"img": "ph-7", "title": "Smaller Account Results", "n": 3, "tot": 3, "spent": 14534.98, "value": 50313, "purch": 91, "roas": 3.46, "cpp": 159.73, "top": "DEC 11 CBO 800 SU COFFEE PH", "tv": 43924, "tr": 3.68, "note": "Smaller ad account, all 3 campaigns shown"}];var i=0;
 var $=function(id){return document.getElementById(id)};
 var P=function(n){return '₱'+n.toLocaleString('en-US',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})};
 function show(n){i=(n+D.length)%D.length;var d=D[i];
-$('mimg').src='img/'+d.img+'.jpg';$('cnt').textContent='Case study 0'+(i+1)+' / 0'+D.length;$('ctitle').textContent=d.title;$('cname').textContent=d.camp;
-$('bv').textContent=P(d.value)+(d.value%1?'':'.00');$('bs').textContent=P(d.spent);$('barv').style.width='100%';$('bars').style.width=Math.min(100,d.spent/d.value*100).toFixed(1)+'%';
+$('mimg').src='img/'+d.img+'.jpg';$('cnt').textContent='Case study 0'+(i+1)+' / 0'+D.length;$('ctitle').textContent=d.title;$('cname').textContent=(d.tot&&d.n>=d.tot?'All '+d.n+' campaigns':'Sum of '+d.n+' campaigns shown'+(d.tot?' (of '+d.tot+' in account)':''));$('ctop').innerHTML='<b>Top campaign:</b> '+d.top+' — '+P(d.tv)+' at '+d.tr.toFixed(2)+'× ROAS';
+$('bv').textContent=P(d.value);$('bs').textContent=P(d.spent);$('barv').style.width='100%';$('bars').style.width=Math.min(100,d.spent/d.value*100).toFixed(1)+'%';
 $('mp').textContent=d.purch.toLocaleString('en-US');$('mr').textContent=d.roas.toFixed(2)+'×';$('mc').textContent=P(d.cpp);$('note').textContent='Historical screenshot • account details masked • click to enlarge — '+d.note;
 document.querySelectorAll('.th').forEach(function(t,k){t.classList.toggle('on',k===i)});document.querySelectorAll('.dots i').forEach(function(t,k){t.classList.toggle('on',k===i)})}
 $('prev').onclick=function(){show(i-1)};$('next').onclick=function(){show(i+1)};
@@ -320,7 +321,7 @@ show(0);
 var lb=$('lb'),im=lb.querySelector('img'),c=lb.querySelector('.lbcap'),last;
 function open(src,cap,from){last=from;im.src=src;im.alt=cap;c.textContent=cap;lb.classList.add('open');$('lbx').focus()}
 function close(){lb.classList.remove('open');if(last)last.focus()}
-$('mainb').onclick=function(){open('img/'+D[i].img+'.jpg',D[i].title+' — '+D[i].camp,$('mainb'))};
+$('mainb').onclick=function(){open('img/'+D[i].img+'.jpg',D[i].title+' — Ads Manager screenshot',$('mainb'))};
 document.querySelectorAll('.main[data-full]').forEach(function(b){b.onclick=function(){open(b.dataset.full,b.dataset.cap,b)}});
 lb.addEventListener('click',function(e){if(e.target!==im)close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()})})();
