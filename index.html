@@ -108,23 +108,51 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 
 /* proof */
 .proof{scroll-margin-top:64px}
-.proof h2{margin-bottom:12px}
-.proof .intro{font-size:16px;color:var(--muted);max-width:62ch;margin-bottom:34px}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.shot{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;text-align:left;border:0;font:inherit;color:inherit;cursor:zoom-in;padding:0;transition:transform .15s,box-shadow .15s}
-.shot:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.18)}
-.shot:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:left top;border-bottom:1px solid #e3e8f6;background:#f4f6fc}
-.shot .cap{padding:16px 20px 20px}
-.shot .tag{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--blue)}
-.shot h3{font-size:17px;font-weight:800;line-height:1.25;margin:4px 0 6px;letter-spacing:-.01em}
-.shot p{font-size:13px;color:var(--muted);line-height:1.5}
-.shot.feature{grid-column:span 3;flex-direction:row}
-.shot.feature img{width:62%;aspect-ratio:auto;border-bottom:0;border-right:1px solid #e3e8f6}
-.shot.feature .cap{display:flex;flex-direction:column;justify-content:center;padding:28px}
-.shot.feature h3{font-size:clamp(22px,2.6vw,30px)}
-.shot.feature p{font-size:15px}
-.note{font-size:12px;color:var(--muted);margin-top:22px;max-width:80ch}
+.proof h2{margin-bottom:28px}
+.pcase{background:#11182b;color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:clamp(20px,3.4vw,38px);margin-bottom:28px}
+.pcase.us{border-color:var(--blue);box-shadow:0 0 0 1px rgba(47,76,255,.5)}
+.pcase .ey{font-size:11px;font-weight:800;letter-spacing:.08em;opacity:.75}
+.pcase .pt{font-size:clamp(26px,3.6vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:14px 0 10px}
+.pcase .pt.blue2{color:#b9c4ff}
+.psub{font-size:15px;opacity:.9;max-width:70ch}
+.pstats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.pstats>div{border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.03)}
+.pstats span,.pm span,.bl span{display:block;font-size:12px;opacity:.75}
+.pstats b{display:block;font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em;margin-top:6px}
+.pstats.in{margin:14px 0}
+.g{color:#4ade80}
+.pcase hr{border:0;border-top:1px solid rgba(255,255,255,.14);margin:6px 0 20px}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.chip{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;font-size:11px;font-weight:800;padding:6px 12px;letter-spacing:.04em}
+.chip.wip{background:rgba(47,76,255,.35);border-color:var(--blue);color:#dfe5ff}
+.loc{font-size:12px;opacity:.75}
+.pcase .ct{font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.01em;margin:16px 0 14px}
+.perf{background:#080d1b;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:18px 20px}
+.perf .ph{font-weight:800;font-size:16px;margin-bottom:14px}
+.perf .ph small{display:block;font-size:11px;font-weight:700;opacity:.6;letter-spacing:.04em;margin-top:4px}
+.bl{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:12px 0 8px}
+.bl span{font-size:13px;opacity:.85}.bl b{font-size:clamp(16px,2vw,20px);font-weight:800}
+.bar{height:9px;border-radius:99px;background:rgba(255,255,255,.88);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:var(--blue);transition:width .3s}
+.bar i.s{background:#8b9ac4}
+.pm{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.pm b{display:block;font-size:clamp(18px,2.4vw,24px);font-weight:800;margin-top:4px}
+.focus{font-size:14px;opacity:.9;margin-top:6px}
+.ah{font-size:18px;font-weight:800;margin:26px 0 12px}
+.main{display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.18);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in}
+.main:focus-visible,.th:focus-visible,.nav2 button:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.main img{display:block;width:100%;height:auto}
+.hint{font-size:12px;opacity:.75;margin:10px 0 14px}
+.thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.th{position:relative;padding:0;border:2px solid rgba(255,255,255,.2);border-radius:10px;overflow:hidden;background:#fff;cursor:pointer;aspect-ratio:16/10}
+.th.on{border-color:var(--blue);box-shadow:0 0 0 2px rgba(47,76,255,.5)}
+.th img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+.th span{position:absolute;left:0;right:0;bottom:0;background:rgba(8,13,27,.82);color:#fff;font-size:10px;font-weight:800;padding:3px 0;text-align:center}
+.nav2{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.nav2 button{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:999px;font:700 13px var(--font);padding:10px 20px;cursor:pointer}
+.nav2 button:hover{border-color:var(--lime);color:var(--lime)}
+.dots{display:flex;gap:7px}.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}.dots i.on{background:var(--blue);background:#6d82ff}
+.disc{font-size:12px;opacity:.7;margin-top:16px;max-width:80ch}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(15,23,41,.92);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:12px}
 .lb.open{display:flex}
 .lb img{max-width:100%;max-height:calc(100vh - 110px);border-radius:10px;background:#fff}
@@ -147,17 +175,15 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 @media (max-width:860px){
   .hero .grid,.profile .grid,.contact .grid,.two{grid-template-columns:1fr}
   .cards{grid-template-columns:1fr 1fr}
-  .shots{grid-template-columns:1fr 1fr}
-  .shot.feature{grid-column:span 2;flex-direction:column}
-  .shot.feature img{width:100%;aspect-ratio:16/10;border-right:0;border-bottom:1px solid #e3e8f6}
+  .pstats{grid-template-columns:1fr 1fr}
   .photo{max-width:420px;transform:none;box-shadow:10px 10px 0 var(--navy2)}
   .tl .row{grid-template-columns:1fr;gap:4px}
   nav ul{gap:14px}
 }
 @media (max-width:560px){
   .cards{grid-template-columns:1fr}
-  .shots{grid-template-columns:1fr}
-  .shot.feature{grid-column:span 1}
+  .thumbs{grid-template-columns:repeat(4,1fr)}
+  .pm{grid-template-columns:1fr 1fr 1fr}
   nav .logo{display:none}
   nav .wrap{justify-content:center}
   section{padding:56px 0}
@@ -236,24 +262,66 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 
 <section class="light proof" id="proof" style="padding-top:0"><div class="wrap">
   <h2>Proof from <span class="blue">Ads Manager.</span></h2>
-  <p class="intro">Real screenshots from the Meta Ads Manager accounts I ran for a Philippine coffee e-commerce brand. Click any image to enlarge.</p>
-  <div class="shots">
-    <button type="button" class="shot feature" data-full="img/1-5m-100-sales-campaigns.jpg" data-cap="₱1.5M+ Meta-reported sales across 100+ sales campaigns"><img src="img/1-5m-100-sales-campaigns.jpg" alt="Meta Ads Manager screenshot: ₱1.5M+ Meta-reported sales across 100+ sales campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE / LIFETIME VIEW</div><h3>₱1.5M+ Meta-reported sales across 100+ sales campaigns</h3><p>Ad account sorted by purchases conversion value. Top campaign: ₱660,975 from 1,131 purchases at 3.57 ROAS on ₱185,312 spent.</p></div></button>
-    <button type="button" class="shot" data-full="img/coffeemax-sales-overview.jpg" data-cap="SIZE UP Coffee / Coffeemax: sales campaigns"><img src="img/coffeemax-sales-overview.jpg" alt="Meta Ads Manager screenshot: SIZE UP Coffee / Coffeemax: sales campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>SIZE UP Coffee / Coffeemax: sales campaigns</h3><p>Top campaign: ₱36,370 spent, 428 purchases, ₱255,994 conversion value, 7.04 ROAS.</p></div></button>
-    <button type="button" class="shot" data-full="img/size-up-herbal-coffee-2024.jpg" data-cap="SIZE UP Herbal Coffee: first scaling run"><img src="img/size-up-herbal-coffee-2024.jpg" alt="Meta Ads Manager screenshot: SIZE UP Herbal Coffee: first scaling run" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE / SEPT - NOV 2024</div><h3>SIZE UP Herbal Coffee: first scaling run</h3><p>Top campaigns at 3.5 to 4.5 ROAS with 124 to 169 purchases each, on ₱19K to ₱27K spend.</p></div></button>
-    <button type="button" class="shot" data-full="img/below-100k-sales.jpg" data-cap="Smaller account view"><img src="img/below-100k-sales.jpg" alt="Meta Ads Manager screenshot: Smaller account view" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>Smaller account view</h3><p>Three campaigns on this account. Best: 79 purchases, ₱43,924 conversion value at 3.68 ROAS.</p></div></button>
-    <button type="button" class="shot" data-full="img/1-6m-90-sales-campaigns.jpg" data-cap="₱1.6M+ Meta-reported sales, 90+ campaigns"><img src="img/1-6m-90-sales-campaigns.jpg" alt="Meta Ads Manager screenshot: ₱1.6M+ Meta-reported sales, 90+ campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>₱1.6M+ Meta-reported sales, 90+ campaigns</h3><p>Top campaign: ₱285,613 conversion value at 3.27 ROAS from 495 purchases.</p></div></button>
-    <button type="button" class="shot" data-full="img/1-6m-100-ecommerce-campaigns.jpg" data-cap="₱1.6M+ Meta-reported sales, 100+ campaigns"><img src="img/1-6m-100-ecommerce-campaigns.jpg" alt="Meta Ads Manager screenshot: ₱1.6M+ Meta-reported sales, 100+ campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>₱1.6M+ Meta-reported sales, 100+ campaigns</h3><p>Top campaign: ₱402,035 conversion value, 673 purchases at 2.88 ROAS.</p></div></button>
-    <button type="button" class="shot" data-full="img/coffeemax-sales-campaigns.jpg" data-cap="SIZE UP / Coffeemax: ROAS-ranked campaigns"><img src="img/coffeemax-sales-campaigns.jpg" alt="Meta Ads Manager screenshot: SIZE UP / Coffeemax: ROAS-ranked campaigns" loading="lazy"><div class="cap"><div class="tag">PH E-COMMERCE</div><h3>SIZE UP / Coffeemax: ROAS-ranked campaigns</h3><p>Sorted by ROAS: best campaign 14.47 ROAS, with several 4 to 8 ROAS winners.</p></div></button>
+  <div class="pcase" id="ph">
+    <div class="ey">01 / PAID SOCIAL / PERFORMANCE MARKETING</div>
+    <h3 class="pt">Real Campaigns. Real Results.</h3>
+    <p class="psub">Actual Meta Ads Manager performance across Philippine e-commerce campaigns.</p>
+    <div class="pstats">
+      <div><span>Highest displayed ROAS</span><b class="g">14.47×</b></div>
+      <div><span>Top single campaign value (PH)</span><b>₱660,975</b></div>
+      <div><span>Top single campaign purchases</span><b>1,131</b></div>
+      <div><span>PH ad account screenshots</span><b>07</b></div>
+    </div>
+    <hr>
+    <div class="prow"><span class="chip" id="cnt">Case study 01 / 07</span><span class="loc">Meta Ads • Philippines</span></div>
+    <h3 class="ct" id="ctitle">E-commerce Sales & Scaling</h3>
+    <div class="perf">
+      <div class="ph">▪ Campaign Performance <small id="cname"></small></div>
+      <div class="bl"><span>Purchase conversion value</span><b id="bv"></b></div><div class="bar"><i id="barv" style="width:100%"></i></div>
+      <div class="bl"><span>Amount spent</span><b id="bs"></b></div><div class="bar"><i id="bars" class="s"></i></div>
+      <div class="pm"><div><span>Purchases</span><b id="mp"></b></div><div><span>ROAS</span><b class="g" id="mr"></b></div><div><span>Cost / purchase</span><b id="mc"></b></div></div>
+    </div>
+    <h4 class="ah">Actual Ads Manager Proof</h4>
+    <button type="button" class="main" id="mainb" aria-label="Enlarge screenshot"><img id="mimg" src="img/ph-1.jpg" alt="Meta Ads Manager screenshot, Philippines e-commerce campaigns"></button>
+    <div class="hint" id="note"></div>
+    <div class="thumbs"><button type="button" class="th on" data-i="0" aria-label="PH screenshot 1"><img src="img/ph-1-t.jpg" alt="" loading="lazy"><span>PH • 1</span></button><button type="button" class="th" data-i="1" aria-label="PH screenshot 2"><img src="img/ph-2-t.jpg" alt="" loading="lazy"><span>PH • 2</span></button><button type="button" class="th" data-i="2" aria-label="PH screenshot 3"><img src="img/ph-3-t.jpg" alt="" loading="lazy"><span>PH • 3</span></button><button type="button" class="th" data-i="3" aria-label="PH screenshot 4"><img src="img/ph-4-t.jpg" alt="" loading="lazy"><span>PH • 4</span></button><button type="button" class="th" data-i="4" aria-label="PH screenshot 5"><img src="img/ph-5-t.jpg" alt="" loading="lazy"><span>PH • 5</span></button><button type="button" class="th" data-i="5" aria-label="PH screenshot 6"><img src="img/ph-6-t.jpg" alt="" loading="lazy"><span>PH • 6</span></button><button type="button" class="th" data-i="6" aria-label="PH screenshot 7"><img src="img/ph-7-t.jpg" alt="" loading="lazy"><span>PH • 7</span></button></div>
+    <div class="nav2"><button type="button" id="prev">‹ Previous</button><div class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><button type="button" id="next">Next ›</button></div>
+    <p class="disc">Historical Meta-reported results, not verified net revenue or profit. No guarantee of future performance. Sensitive details masked.</p>
   </div>
-  <p class="note">Figures are Meta-reported (purchases conversion value, date range Nov 2023 to Dec 2026) in Philippine pesos. Results depend on product, offer and budget and do not guarantee the same outcome for other brands.</p>
+
+  <div class="pcase us" id="us">
+    <div class="prow"><div class="ey">02 / INTERNATIONAL CLIENT / UNITED STATES</div><span class="chip wip">WORK IN PROGRESS</span></div>
+    <h3 class="pt blue2">US Health Supplements — Emerging Brand</h3>
+    <p class="psub">Current client project focused on building market traction for a new US supplement brand. Initial sales began after the first two weeks, as reported by the campaign manager.</p>
+    <div class="perf">
+      <div class="ph">Early-stage funnel performance</div>
+      <div class="pstats in"><div><span>Add to cart events</span><b>725</b></div><div><span>Checkouts initiated</span><b>296</b></div><div><span>Recorded purchases</span><b>12</b></div><div><span>Campaigns shown</span><b>8</b></div></div>
+      <p class="focus"><b>Current focus:</b> Creative testing, conversion optimization, audience development and abandoned-checkout recovery.</p>
+    </div>
+    <h4 class="ah">Confidential Ads Manager Proof</h4>
+    <button type="button" class="main" data-full="img/us-1.jpg" data-cap="US client Ads Manager (redacted)" aria-label="Enlarge redacted screenshot"><img src="img/us-1.jpg" alt="Redacted Meta Ads Manager screenshot, US client account" loading="lazy"></button>
+    <p class="disc">Client identity and sensitive information concealed. Click to enlarge the redacted image. Checkout events do not establish unique abandoned orders. Profitability has not yet been established.</p>
+  </div>
 </div></section>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer"><button type="button" id="lbx">CLOSE ✕</button><img alt=""><div class="lbcap"></div></div>
 <script>
-(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img'),c=lb.querySelector('.lbcap'),last;
+(function(){var D=[{"img": "ph-1", "title": "E-commerce Sales & Scaling", "camp": "JAN 15 CBO 800 SU COFFEE PH", "spent": 185312.21, "value": 660975, "purch": 1131, "roas": 3.57, "cpp": 163.85, "note": "Ad account, 100+ sales campaigns"}, {"img": "ph-2", "title": "Scaling Winners on CBO 800", "camp": "JAN 17 CBO 800 SU COFFEE PH", "spent": 87246.23, "value": 285613, "purch": 495, "roas": 3.27, "cpp": 176.26, "note": "Ad account, 90+ campaigns"}, {"img": "ph-3", "title": "Scaling Winners, Second Account", "camp": "JAN 09 CBO 800 SU MOKOH", "spent": 139536.38, "value": 402035, "purch": 673, "roas": 2.88, "cpp": 207.33, "note": "Ad account, 100+ e-commerce campaigns"}, {"img": "ph-4", "title": "Messaging Sales Campaign", "camp": "NEW MSGING CFMAX", "spent": 36370.03, "value": 255994, "purch": 428, "roas": 7.04, "cpp": 84.98, "note": "SIZE UP Coffee / Coffeemax"}, {"img": "ph-5", "title": "ROAS-Ranked Campaign Review", "camp": "SU PAGE 01 Sales Campaign", "spent": 3021.77, "value": 43728, "purch": 72, "roas": 14.47, "cpp": 41.97, "note": "Sorted by ROAS, small-budget test campaign"}, {"img": "ph-6", "title": "First Scaling Run, Sept to Nov 2024", "camp": "OCT 07 DUP SIZE UP MOKOH NEW VID", "spent": 26540.01, "value": 97834, "purch": 169, "roas": 3.69, "cpp": 157.04, "note": "SIZE UP Herbal Coffee"}, {"img": "ph-7", "title": "Smaller Account Results", "camp": "DEC 11 CBO 800 SU COFFEE PH", "spent": 11925.02, "value": 43924, "purch": 79, "roas": 3.68, "cpp": 150.95, "note": "Smaller ad account, 3 campaigns"}];var i=0;
+var $=function(id){return document.getElementById(id)};
+var P=function(n){return '₱'+n.toLocaleString('en-US',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})};
+function show(n){i=(n+D.length)%D.length;var d=D[i];
+$('mimg').src='img/'+d.img+'.jpg';$('cnt').textContent='Case study 0'+(i+1)+' / 0'+D.length;$('ctitle').textContent=d.title;$('cname').textContent=d.camp;
+$('bv').textContent=P(d.value)+(d.value%1?'':'.00');$('bs').textContent=P(d.spent);$('barv').style.width='100%';$('bars').style.width=Math.min(100,d.spent/d.value*100).toFixed(1)+'%';
+$('mp').textContent=d.purch.toLocaleString('en-US');$('mr').textContent=d.roas.toFixed(2)+'×';$('mc').textContent=P(d.cpp);$('note').textContent='Historical screenshot • account details masked • click to enlarge — '+d.note;
+document.querySelectorAll('.th').forEach(function(t,k){t.classList.toggle('on',k===i)});document.querySelectorAll('.dots i').forEach(function(t,k){t.classList.toggle('on',k===i)})}
+$('prev').onclick=function(){show(i-1)};$('next').onclick=function(){show(i+1)};
+document.querySelectorAll('.th').forEach(function(t){t.onclick=function(){show(+t.dataset.i)}});
+show(0);
+var lb=$('lb'),im=lb.querySelector('img'),c=lb.querySelector('.lbcap'),last;
+function open(src,cap,from){last=from;im.src=src;im.alt=cap;c.textContent=cap;lb.classList.add('open');$('lbx').focus()}
 function close(){lb.classList.remove('open');if(last)last.focus()}
-document.querySelectorAll('.shot').forEach(function(b){b.addEventListener('click',function(){last=b;im.src=b.dataset.full;im.alt=b.dataset.cap;c.textContent=b.dataset.cap;lb.classList.add('open');document.getElementById('lbx').focus()})});
+$('mainb').onclick=function(){open('img/'+D[i].img+'.jpg',D[i].title+' — '+D[i].camp,$('mainb'))};
+document.querySelectorAll('.main[data-full]').forEach(function(b){b.onclick=function(){open(b.dataset.full,b.dataset.cap,b)}});
 lb.addEventListener('click',function(e){if(e.target!==im)close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()})})();
 </script>
