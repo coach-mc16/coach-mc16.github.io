@@ -159,6 +159,46 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 .lb .lbcap{color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;text-align:center}
 .lb button{position:absolute;top:16px;right:20px;background:var(--lime);color:var(--navy);border:0;border-radius:999px;font:800 12px var(--font);letter-spacing:.06em;padding:10px 16px;cursor:pointer}
 
+/* creative */
+.creative{scroll-margin-top:64px}
+.creative .ey{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.creative h2{margin:10px 0 6px}
+.creative .tag{font-weight:800;font-size:14px;color:var(--blue)}
+.creative .csub{font-size:15px;color:var(--muted);margin:16px 0 18px;max-width:70ch}
+.cchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.cchips span{background:#fff;border-radius:10px;font-size:12px;font-weight:700;padding:9px 14px;box-shadow:0 1px 6px rgba(15,23,41,.08)}
+.ctabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.ctabs button{background:#fff;color:var(--ink);border:1px solid #cfd6ee;border-radius:999px;font:700 13px var(--font);padding:10px 16px;cursor:pointer}
+.ctabs button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.ctabs button:focus-visible,.vnav button:focus-visible,.vt:focus-visible,.vplay:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.feat{background:#fff;border:1px solid #d5dcf0;border-radius:22px;padding:clamp(16px,2.6vw,28px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,290px) 1fr;gap:clamp(20px,3.4vw,40px);align-items:start}
+.vwrap{position:relative;aspect-ratio:9/16;width:100%;background:#11182b;border-radius:14px;overflow:hidden}
+.vwrap iframe,.vwrap .vplay{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vplay{padding:0;background:#11182b;cursor:pointer;display:block}
+.vplay img{width:100%;height:100%;object-fit:cover;display:block}
+.vplay i{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.vplay i:after{content:"";position:absolute;left:25px;top:19px;border-left:21px solid var(--navy);border-top:13px solid transparent;border-bottom:13px solid transparent}
+.finfo .k{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.finfo h3{font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.01em;margin:6px 0 8px}
+.finfo p{font-size:14px;color:var(--muted)}
+.finfo hr{border:0;border-top:1px solid #d5dcf0;margin:18px 0}
+.finfo .l{margin-top:14px}.finfo .l p{color:var(--ink);margin-top:3px}
+.finfo a.yt{display:inline-block;margin-top:16px;font-weight:800;font-size:14px;color:var(--blue)}
+.vnav{display:flex;align-items:center;justify-content:space-between;margin-top:20px;font-size:13px;font-weight:700}
+.vnav button{background:#fff;border:1px solid #cfd6ee;border-radius:999px;font:700 13px var(--font);padding:9px 18px;cursor:pointer;color:var(--ink)}
+.vnav button:hover{border-color:var(--blue);color:var(--blue)}
+.creative h4{font-size:18px;font-weight:800;margin:26px 0 12px}
+.vthumbs{display:grid;grid-template-columns:repeat(4,minmax(0,150px));gap:12px}
+.vt{position:relative;padding:0;border:2px solid #d5dcf0;border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;text-align:left;font:700 12px var(--font);color:var(--ink)}
+.vt.on{border-color:var(--blue);background:var(--blue);color:#fff}
+.vt .im{display:block;aspect-ratio:9/16;background:#dbe1f0;overflow:hidden}
+.vt img{width:100%;height:100%;object-fit:cover;display:block}
+.vt span.n{display:block;padding:7px 9px}
+.creative .cnote{font-size:11px;color:var(--muted);margin-top:16px}
+@media (max-width:700px){.fgrid{grid-template-columns:1fr}.vwrap{max-width:240px;margin:0 auto}}
+@media (max-width:560px){.vthumbs{grid-template-columns:repeat(2,minmax(0,150px))}}
+
 /* contact */
 .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .contact h1{font-size:clamp(38px,6vw,64px);margin-bottom:22px}
@@ -195,7 +235,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 <nav><div class="wrap">
   <a class="logo" href="#top">COACH<span>MC</span></a>
   <ul>
-    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li>
+    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li><li><a href="#creative">Creative</a></li>
     <li><a href="#brands">Brands</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -231,7 +271,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
   <h2>What I bring to your business.</h2>
   <div class="cards">
     <a class="card" href="#proof"><div class="num">01</div><h3>Paid social</h3><p>Meta &amp; TikTok Ads, hook testing, budget allocation, scaling, and health and wellness ad compliance.</p><span class="go">SEE THE PROOF →</span></a>
-    <a class="card" href="#work-1"><div class="num">02</div><h3>AI creative</h3><p>Google Flow video ads, CapCut editing, short-form content and complete ad copy packages.</p><span class="go">SEE THE WORK →</span></a>
+    <a class="card" href="#creative"><div class="num">02</div><h3>AI creative</h3><p>Google Flow video ads, CapCut editing, short-form content and complete ad copy packages.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-3"><div class="num">03</div><h3>CRM &amp; automation</h3><p>GoHighLevel, Klaviyo and Botcake: SMS, email, chatbots and instant lead follow-up.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-1"><div class="num">04</div><h3>E-commerce &amp; web</h3><p>Shopify customization, product pages, bundles, SEO audits, HTML and PHP.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-1"><div class="num">05</div><h3>Social media</h3><p>Content calendars, Metricool scheduling, Facebook, Instagram, TikTok and YouTube Shorts.</p><span class="go">SEE THE WORK →</span></a>
@@ -325,6 +365,44 @@ $('mainb').onclick=function(){open('img/'+D[i].img+'.jpg',D[i].title+' — Ads M
 document.querySelectorAll('.main[data-full]').forEach(function(b){b.onclick=function(){open(b.dataset.full,b.dataset.cap,b)}});
 lb.addEventListener('click',function(e){if(e.target!==im)close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()})})();
+</script>
+
+<section class="light creative" id="creative" style="padding-top:0"><div class="wrap">
+  <div class="ey">02 / AI CREATIVE / VIDEO PRODUCTION</div>
+  <h2>Creativity Powered by <span class="blue">AI.</span></h2>
+  <div class="tag">Designed for attention. Built for marketing.</div>
+  <p class="csub">Explore selected AI video projects across five industries and creative formats.</p>
+  <div class="cchips"><span>AI Video Production</span><span>Cinematic Storytelling</span><span>AI Brand Presenters</span><span>Ad Creative Development</span></div>
+  <div class="ctabs" id="ctabs" role="group" aria-label="Video categories"></div>
+  <div class="feat">
+    <div class="fgrid">
+      <div class="vwrap" id="vwrap"></div>
+      <div class="finfo">
+        <div class="k" id="fk"></div><h3 id="ft"></h3><p id="fd"></p><hr>
+        <div class="l"><div class="k">MY ROLE</div><p>Creative strategy, scriptwriting, AI video generation and post-production.</p></div>
+        <div class="l"><div class="k">PRODUCTION TOOLS</div><p>Google Flow · CapCut · Generative AI tools</p></div>
+        <a class="yt" id="fy" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+      </div>
+    </div>
+    <div class="vnav"><button type="button" id="vprev">‹ Previous</button><span id="vcnt"></span><button type="button" id="vnext">Next ›</button></div>
+  </div>
+  <h4>Browse video collection</h4>
+  <div class="vthumbs" id="vthumbs"></div>
+  <p class="cnote">Selected portfolio samples. Client names omitted from gallery labels. Videos are hosted on YouTube.</p>
+</div></section>
+
+<script>
+(function(){var C=[{"n": "Health & Wellness", "d": "Product storytelling and AI-led wellness advertising.", "ids": ["Mq8cETJsQSs", "_KVDIel-wnc", "xox_qthW8jE", "AIFhB692ro4"]}, {"n": "Healthcare & Telehealth", "d": "Story-led video content for healthcare and telehealth brands.", "ids": ["ShQ1HFTokks", "nOvU3b2idBg", "Zv8aQ7xcJV0", "v_k60NQruaY"]}, {"n": "Men's Wellness", "d": "Story-driven video ads for men's wellness products.", "ids": ["BlnP0eUygHI", "4JzoRK1UK8E", "VRF0KR6PK5Q"]}, {"n": "Cinematic Films & Drama", "d": "AI-generated short films and drama series.", "ids": ["x3Hvqg6zLoE", "gLG1lz5N_zo", "2i7OFHx0_3Y"]}, {"n": "Restaurant & Hospitality", "d": "Food and hospitality storytelling for restaurant brands.", "ids": ["L6Qbpq58SUI", "cLHucPre9z0", "OMZRBu-xaCk"]}];var ci=0,vi=0;
+var $=function(id){return document.getElementById(id)};
+var T=function(c,n){return c.n+' — Video '+(n<9?'0':'')+(n+1)};
+function tabs(){var t=$('ctabs');t.innerHTML='';C.forEach(function(c,k){var b=document.createElement('button');b.type='button';b.textContent=c.n+' ('+c.ids.length+')';b.setAttribute('aria-pressed',k===ci);b.onclick=function(){ci=k;vi=0;render()};t.appendChild(b)})}
+function player(id,title){var w=$('vwrap');w.innerHTML='';var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Play '+title);b.innerHTML='<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy"><i></i>';
+b.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.innerHTML='';w.appendChild(f)};w.appendChild(b)}
+function render(){var c=C[ci],id=c.ids[vi],title=T(c,vi);tabs();
+player(id,title);$('fk').textContent='FEATURED VIDEO '+(vi+1)+' / '+c.ids.length;$('ft').textContent=title;$('fd').textContent=c.d;$('fy').href='https://youtube.com/shorts/'+id;$('vcnt').textContent=(vi+1)+' / '+c.ids.length;
+var th=$('vthumbs');th.innerHTML='';c.ids.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.className='vt'+(k===vi?' on':'');b.setAttribute('aria-label','Show '+T(c,k));b.innerHTML='<span class="im"><img src="https://i.ytimg.com/vi/'+x+'/hqdefault.jpg" alt="" loading="lazy"></span><span class="n">Video 0'+(k+1)+'</span>';b.onclick=function(){vi=k;render()};th.appendChild(b)})}
+$('vprev').onclick=function(){var n=C[ci].ids.length;vi=(vi-1+n)%n;render()};$('vnext').onclick=function(){var n=C[ci].ids.length;vi=(vi+1)%n;render()};
+render()})();
 </script>
 
 <section class="dark brands" id="brands"><div class="wrap">
