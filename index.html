@@ -197,7 +197,7 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 .side li button{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;border-radius:8px;font:600 13px var(--font);color:var(--navy);text-align:left;padding:7px 6px;cursor:pointer}
 .side li button:before{content:"✔";color:var(--blue);font-weight:900}
 .side li button:hover,.side li button[aria-current=true]{background:#eef1fb;color:var(--blue)}
-.vall{margin-top:auto;align-self:center;border:2px solid var(--blue);color:var(--blue);background:#fff;border-radius:999px;font:800 14px var(--font);padding:11px 26px;cursor:pointer}
+.vall{display:inline-block;text-align:center;margin-top:auto;align-self:center;border:2px solid var(--blue);color:var(--blue);background:#fff;border-radius:999px;font:800 14px var(--font);padding:11px 26px;cursor:pointer}
 .vall:hover{background:var(--blue);color:#fff}
 .bhead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:30px 0 16px}
 .bhead h4{display:flex;align-items:center;gap:12px;font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em}
@@ -405,7 +405,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classLis
         </div>
         <a class="ybtn" id="fy" href="#" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
       </div>
-      <aside class="side"><h4>Explore More Videos</h4><p>Browse the complete collection across 5 categories.</p><ul id="sidel"></ul><button type="button" class="vall" id="vall">View All Videos →</button></aside>
+      <aside class="side"><h4>Explore More Videos</h4><p>Browse the complete collection across 5 categories.</p><ul id="sidel"></ul><a class="vall" id="vall" href="https://www.youtube.com/@EcomAiMastery" target="_blank" rel="noopener">View All Videos →</a></aside>
     </div>
   </div>
   <div class="bhead" id="vbrowse"><h4><i></i>Browse Video Collection</h4>
@@ -433,7 +433,7 @@ var s=$('sidel');s.innerHTML='';C.forEach(function(x,k){var li=document.createEl
 var th=$('vthumbs');th.innerHTML='';F.slice(pg*P,pg*P+P).forEach(function(x){var b=document.createElement('button');b.type='button';b.className='vt'+(x.c===ci&&x.v===vi?' on':'');b.setAttribute('aria-label','Show '+T(C[x.c],x.v));b.innerHTML='<span class="im"><img src="'+thumb(x.id)+'" alt="" loading="lazy"><span class="pb"></span></span><span class="n">Video '+N(x.v)+'</span><span class="c">'+C[x.c].n+'</span>';b.onclick=function(){pick(x.c,x.v);$('vwrap').scrollIntoView({block:'nearest',behavior:'smooth'})};th.appendChild(b)});
 var d=$('bdots');d.innerHTML='';for(var k=0;k<pages;k++)(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Page '+(k+1));if(k===pg)b.setAttribute('aria-current','true');b.onclick=function(){pg=k;render()};d.appendChild(b)})(k)}
 $('bprev').onclick=function(){var n=Math.ceil(F.length/per());pg=(pg-1+n)%n;render()};$('bnext').onclick=function(){var n=Math.ceil(F.length/per());pg=(pg+1)%n;render()};
-$('vall').onclick=function(){$('vbrowse').scrollIntoView({behavior:'smooth',block:'start'})};
+
 var lp=per();window.addEventListener('resize',function(){if(per()!==lp){lp=per();pick(ci,vi)}});
 render()})();
 </script>
