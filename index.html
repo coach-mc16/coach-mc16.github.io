@@ -161,43 +161,64 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 
 /* creative */
 .creative{scroll-margin-top:64px}
-.creative .ey{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
-.creative h2{margin:10px 0 6px}
-.creative .tag{font-weight:800;font-size:14px;color:var(--blue)}
-.creative .csub{font-size:15px;color:var(--muted);margin:16px 0 18px;max-width:70ch}
-.cchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-.cchips span{background:#fff;border-radius:10px;font-size:12px;font-weight:700;padding:9px 14px;box-shadow:0 1px 6px rgba(15,23,41,.08)}
-.ctabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.ctabs button{background:#fff;color:var(--ink);border:1px solid #cfd6ee;border-radius:999px;font:700 13px var(--font);padding:10px 16px;cursor:pointer}
+.creative .cey{display:inline-block;border:1px solid #c5cdf3;background:#e4e9fb;color:var(--blue);border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 14px}
+.creative h2{margin:12px 0 8px}
+.creative .tag{font-weight:800;font-size:clamp(16px,2vw,20px)}
+.creative .csub{font-size:15px;color:var(--muted);margin:10px 0 22px;max-width:62ch}
+.ctabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.ctabs button{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);border:1px solid #d5dcf0;border-radius:999px;font:700 13px var(--font);padding:10px 14px;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,41,.08)}
+.ctabs svg,.side svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .ctabs button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.ctabs button:focus-visible,.vnav button:focus-visible,.vt:focus-visible,.vplay:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.feat{background:#fff;border:1px solid #d5dcf0;border-radius:22px;padding:clamp(16px,2.6vw,28px)}
-.fgrid{display:grid;grid-template-columns:minmax(0,290px) 1fr;gap:clamp(20px,3.4vw,40px);align-items:start}
-.vwrap{position:relative;aspect-ratio:9/16;width:100%;background:#11182b;border-radius:14px;overflow:hidden}
+.ctabs button:focus-visible,.bnav button:focus-visible,.vt:focus-visible,.vplay:focus-visible,.side button:focus-visible,.bdots button:focus-visible,.ybtn:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.feat{background:#fff;border:1px solid #d5dcf0;border-radius:22px;padding:clamp(16px,2.4vw,28px);box-shadow:0 6px 24px rgba(15,23,41,.06)}
+.fgrid{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) minmax(0,310px);gap:clamp(18px,2.6vw,34px);align-items:stretch}
+.vwrap{position:relative;aspect-ratio:9/16;width:100%;background:#11182b;border-radius:14px;overflow:hidden;align-self:start}
 .vwrap iframe,.vwrap .vplay{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vplay{padding:0;background:#11182b;cursor:pointer;display:block}
 .vplay img{width:100%;height:100%;object-fit:cover;display:block}
-.vplay i{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 6px 20px rgba(0,0,0,.35)}
-.vplay i:after{content:"";position:absolute;left:25px;top:19px;border-left:21px solid var(--navy);border-top:13px solid transparent;border-bottom:13px solid transparent}
-.finfo .k{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
-.finfo h3{font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.01em;margin:6px 0 8px}
-.finfo p{font-size:14px;color:var(--muted)}
+.pbtn{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.pbtn:after{content:"";position:absolute;left:24px;top:17px;border-left:20px solid var(--navy);border-top:13px solid transparent;border-bottom:13px solid transparent}
+.badge{display:inline-block;background:#d9e0ff;color:#1d2a8f;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 12px}
+.finfo h3{font-size:clamp(22px,2.8vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:14px 0 8px}
+.finfo>p{font-size:15px;color:var(--muted)}
 .finfo hr{border:0;border-top:1px solid #d5dcf0;margin:18px 0}
-.finfo .l{margin-top:14px}.finfo .l p{color:var(--ink);margin-top:3px}
-.finfo a.yt{display:inline-block;margin-top:16px;font-weight:800;font-size:14px;color:var(--blue)}
-.vnav{display:flex;align-items:center;justify-content:space-between;margin-top:20px;font-size:13px;font-weight:700}
-.vnav button{background:#fff;border:1px solid #cfd6ee;border-radius:999px;font:700 13px var(--font);padding:9px 18px;cursor:pointer;color:var(--ink)}
-.vnav button:hover{border-color:var(--blue);color:var(--blue)}
-.creative h4{font-size:18px;font-weight:800;margin:26px 0 12px}
-.vthumbs{display:grid;grid-template-columns:repeat(4,minmax(0,150px));gap:12px}
-.vt{position:relative;padding:0;border:2px solid #d5dcf0;border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;text-align:left;font:700 12px var(--font);color:var(--ink)}
-.vt.on{border-color:var(--blue);background:var(--blue);color:#fff}
-.vt .im{display:block;aspect-ratio:9/16;background:#dbe1f0;overflow:hidden}
-.vt img{width:100%;height:100%;object-fit:cover;display:block}
-.vt span.n{display:block;padding:7px 9px}
-.creative .cnote{font-size:11px;color:var(--muted);margin-top:16px}
-@media (max-width:700px){.fgrid{grid-template-columns:1fr}.vwrap{max-width:240px;margin:0 auto}}
-@media (max-width:560px){.vthumbs{grid-template-columns:repeat(2,minmax(0,150px))}}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.two2 .k{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:.03em;color:var(--navy);margin-bottom:10px}
+.two2 .k svg{width:18px;height:18px;fill:var(--blue);stroke:none}
+.two2 ul{list-style:none;display:grid;gap:9px}
+.two2 li{display:flex;gap:9px;font-size:13px;color:#2a3553;line-height:1.35}
+.two2 li:before{content:"✔";color:var(--blue);font-weight:900;flex:none}
+.ybtn{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--blue);color:#fff;border-radius:999px;font-weight:800;font-size:15px;padding:15px 28px;box-shadow:0 8px 20px rgba(47,76,255,.3)}
+.ybtn:hover{background:#2540e0}
+.side{border-left:1px solid #d5dcf0;padding-left:clamp(18px,2.6vw,34px);display:flex;flex-direction:column}
+.side h4{font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em;margin:6px 0 6px}
+.side>p{font-size:14px;color:var(--muted)}
+.side ul{list-style:none;margin:16px 0;display:grid;gap:4px}
+.side li button{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;border-radius:8px;font:600 13px var(--font);color:var(--navy);text-align:left;padding:7px 6px;cursor:pointer}
+.side li button:before{content:"✔";color:var(--blue);font-weight:900}
+.side li button:hover,.side li button[aria-current=true]{background:#eef1fb;color:var(--blue)}
+.vall{margin-top:auto;align-self:center;border:2px solid var(--blue);color:var(--blue);background:#fff;border-radius:999px;font:800 14px var(--font);padding:11px 26px;cursor:pointer}
+.vall:hover{background:var(--blue);color:#fff}
+.bhead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:30px 0 16px}
+.bhead h4{display:flex;align-items:center;gap:12px;font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em}
+.bhead h4 i{position:relative;width:34px;height:34px;border-radius:50%;background:var(--blue);flex:none}
+.bhead h4 i:after{content:"";position:absolute;left:13px;top:9px;border-left:12px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.bnav{display:flex;align-items:center;gap:12px}
+.bnav button.pn{background:#fff;border:1px solid #cfd6ee;border-radius:10px;font:700 13px var(--font);padding:8px 14px;cursor:pointer;color:var(--navy)}
+.bnav button.pn:hover{border-color:var(--blue);color:var(--blue)}
+.bdots{display:flex;gap:8px}.bdots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#c5cdf3;cursor:pointer}.bdots button[aria-current=true]{background:var(--blue)}
+.vthumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.vt{position:relative;padding:0;border:0;border-radius:14px;overflow:hidden;background:var(--blue);cursor:pointer;text-align:center;color:#fff;box-shadow:0 4px 14px rgba(15,23,41,.14)}
+.vt.on{box-shadow:0 0 0 3px var(--lime),0 0 0 6px var(--navy)}
+.vt .im{position:relative;display:block;aspect-ratio:5/4;background:#dbe1f0;overflow:hidden}
+.vt .im img{position:absolute;top:0;left:-68.8%;width:237.6%;height:auto;max-width:none;display:block}
+.vt .pb{position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:rgba(15,23,41,.55);border:2px solid #fff}
+.vt .pb:after{content:"";position:absolute;left:13px;top:8px;border-left:12px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.vt .n{display:block;font-weight:800;font-size:14px;padding:9px 6px 2px}
+.vt .c{display:block;font-weight:600;font-size:11px;opacity:.85;padding:0 6px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.creative .cnote{font-size:11px;color:var(--muted);margin-top:18px}
+@media (max-width:1000px){.fgrid{grid-template-columns:minmax(0,250px) 1fr}.side{grid-column:1/-1;border-left:0;border-top:1px solid #d5dcf0;padding:18px 0 0}.vthumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.fgrid{grid-template-columns:1fr}.vwrap{max-width:240px;margin:0 auto}.two2{grid-template-columns:1fr}.vthumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* contact */
 .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
@@ -368,40 +389,52 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classLis
 </script>
 
 <section class="light creative" id="creative" style="padding-top:0"><div class="wrap">
-  <div class="ey">02 / AI CREATIVE / VIDEO PRODUCTION</div>
+  <span class="cey">02 / AI CREATIVE</span>
   <h2>Creativity Powered by <span class="blue">AI.</span></h2>
   <div class="tag">Designed for attention. Built for marketing.</div>
-  <p class="csub">Explore selected AI video projects across five industries and creative formats.</p>
-  <div class="cchips"><span>AI Video Production</span><span>Cinematic Storytelling</span><span>AI Brand Presenters</span><span>Ad Creative Development</span></div>
+  <p class="csub">Explore a collection of AI video projects across five industries, showcasing my skills in storytelling, video production, and creative marketing.</p>
   <div class="ctabs" id="ctabs" role="group" aria-label="Video categories"></div>
   <div class="feat">
     <div class="fgrid">
       <div class="vwrap" id="vwrap"></div>
       <div class="finfo">
-        <div class="k" id="fk"></div><h3 id="ft"></h3><p id="fd"></p><hr>
-        <div class="l"><div class="k">MY ROLE</div><p>Creative strategy, scriptwriting, AI video generation and post-production.</p></div>
-        <div class="l"><div class="k">PRODUCTION TOOLS</div><p>Google Flow · CapCut · Generative AI tools</p></div>
-        <a class="yt" id="fy" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+        <span class="badge" id="fk"></span><h3 id="ft"></h3><p id="fd"></p><hr>
+        <div class="two2">
+          <div><div class="k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L2 9.3l7-.8z"/></svg>PROJECT HIGHLIGHTS</div><ul><li>Creative strategy &amp; scriptwriting</li><li>AI video generation &amp; post-production</li><li id="fb"></li></ul></div>
+          <div><div class="k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zm9 4.7v-2.4l-2.3-.6a7 7 0 00-.7-1.6l1.2-2-1.7-1.7-2 1.2a7 7 0 00-1.6-.7L13.2 3h-2.4l-.6 2.3a7 7 0 00-1.6.7l-2-1.2-1.7 1.7 1.2 2a7 7 0 00-.7 1.6L3 10.8v2.4l2.3.6c.2.6.4 1.1.7 1.6l-1.2 2 1.7 1.7 2-1.2c.5.3 1 .5 1.6.7l.6 2.3h2.4l.6-2.3c.6-.2 1.1-.4 1.6-.7l2 1.2 1.7-1.7-1.2-2c.3-.5.5-1 .7-1.6z"/></svg>PRODUCTION TOOLS</div><ul><li>Google Flow</li><li>CapCut</li><li>Generative AI tools</li></ul></div>
+        </div>
+        <a class="ybtn" id="fy" href="#" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
       </div>
+      <aside class="side"><h4>Explore More Videos</h4><p>Browse the complete collection across 5 categories.</p><ul id="sidel"></ul><button type="button" class="vall" id="vall">View All Videos →</button></aside>
     </div>
-    <div class="vnav"><button type="button" id="vprev">‹ Previous</button><span id="vcnt"></span><button type="button" id="vnext">Next ›</button></div>
   </div>
-  <h4>Browse video collection</h4>
+  <div class="bhead" id="vbrowse"><h4><i></i>Browse Video Collection</h4>
+    <div class="bnav"><button type="button" class="pn" id="bprev">‹ Previous</button><div class="bdots" id="bdots"></div><button type="button" class="pn" id="bnext">Next ›</button></div></div>
   <div class="vthumbs" id="vthumbs"></div>
   <p class="cnote">Selected portfolio samples. Client names omitted from gallery labels. Videos are hosted on YouTube.</p>
 </div></section>
 
 <script>
-(function(){var C=[{"n": "Health & Wellness", "d": "Product storytelling and AI-led wellness advertising.", "ids": ["Mq8cETJsQSs", "_KVDIel-wnc", "xox_qthW8jE", "AIFhB692ro4"]}, {"n": "Healthcare & Telehealth", "d": "Story-led video content for healthcare and telehealth brands.", "ids": ["ShQ1HFTokks", "nOvU3b2idBg", "Zv8aQ7xcJV0", "v_k60NQruaY"]}, {"n": "Men's Wellness", "d": "Story-driven video ads for men's wellness products.", "ids": ["BlnP0eUygHI", "4JzoRK1UK8E", "VRF0KR6PK5Q"]}, {"n": "Cinematic Films & Drama", "d": "AI-generated short films and drama series.", "ids": ["x3Hvqg6zLoE", "gLG1lz5N_zo", "2i7OFHx0_3Y"]}, {"n": "Restaurant & Hospitality", "d": "Food and hospitality storytelling for restaurant brands.", "ids": ["L6Qbpq58SUI", "cLHucPre9z0", "OMZRBu-xaCk"]}];var ci=0,vi=0;
+(function(){var C=[{"n": "Health & Wellness", "d": "Product storytelling and AI-led wellness advertising.", "b": "Engaging product presentation", "i": "heart", "ids": ["Mq8cETJsQSs", "_KVDIel-wnc", "xox_qthW8jE", "AIFhB692ro4"]}, {"n": "Healthcare & Telehealth", "d": "Story-led video content for healthcare and telehealth brands.", "b": "Clear, trust-building storytelling", "i": "steth", "ids": ["ShQ1HFTokks", "nOvU3b2idBg", "Zv8aQ7xcJV0", "v_k60NQruaY"]}, {"n": "Men's Wellness", "d": "Story-driven video ads for men's wellness products.", "b": "Story-driven ad creative", "i": "dumb", "ids": ["BlnP0eUygHI", "4JzoRK1UK8E", "VRF0KR6PK5Q"]}, {"n": "Cinematic Films & Drama", "d": "AI-generated short films and drama series.", "b": "Cinematic scenes and consistent characters", "i": "film", "ids": ["x3Hvqg6zLoE", "gLG1lz5N_zo", "2i7OFHx0_3Y"]}, {"n": "Restaurant & Hospitality", "d": "Food and hospitality storytelling for restaurant brands.", "b": "Appetizing food and brand storytelling", "i": "fork", "ids": ["L6Qbpq58SUI", "cLHucPre9z0", "OMZRBu-xaCk"]}];var IC={"heart": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z\"/><path d=\"M3 12h4l2-3 3 6 2-3h4\"/></svg>", "steth": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 3v6a4 4 0 0 0 8 0V3\"/><path d=\"M9 13v2a5 5 0 0 0 10 0v-2\"/><circle cx=\"19\" cy=\"11\" r=\"2\"/></svg>", "dumb": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 6v12M3 9v6M18 6v12M21 9v6M6 12h12\"/></svg>", "film": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"9\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M3 9l2.5-5 4 1L7 10M10 5l4 1-2.5 4M14.5 6l4 1L16 10\"/></svg>", "fork": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 21V3c-2.5 1-4 4-4 8h4\"/></svg>"};
+var ci=0,vi=0,pg=0;
 var $=function(id){return document.getElementById(id)};
-var T=function(c,n){return c.n+' — Video '+(n<9?'0':'')+(n+1)};
-function tabs(){var t=$('ctabs');t.innerHTML='';C.forEach(function(c,k){var b=document.createElement('button');b.type='button';b.textContent=c.n+' ('+c.ids.length+')';b.setAttribute('aria-pressed',k===ci);b.onclick=function(){ci=k;vi=0;render()};t.appendChild(b)})}
-function player(id,title){var w=$('vwrap');w.innerHTML='';var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Play '+title);b.innerHTML='<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy"><i></i>';
+var N=function(n){return (n<9?'0':'')+(n+1)};
+var T=function(c,n){return c.n+' — Video '+N(n)};
+var F=[];C.forEach(function(c,a){c.ids.forEach(function(x,b){F.push({c:a,v:b,id:x})})});
+var per=function(){var w=window.innerWidth;return w<=700?2:w<=1000?3:5};
+var thumb=function(id){return 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg'};
+function player(id,title){var w=$('vwrap');w.innerHTML='';var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Play '+title);b.innerHTML='<img src="'+thumb(id)+'" alt=""><span class="pbtn"></span>';
 b.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.innerHTML='';w.appendChild(f)};w.appendChild(b)}
-function render(){var c=C[ci],id=c.ids[vi],title=T(c,vi);tabs();
-player(id,title);$('fk').textContent='FEATURED VIDEO '+(vi+1)+' / '+c.ids.length;$('ft').textContent=title;$('fd').textContent=c.d;$('fy').href='https://youtube.com/shorts/'+id;$('vcnt').textContent=(vi+1)+' / '+c.ids.length;
-var th=$('vthumbs');th.innerHTML='';c.ids.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.className='vt'+(k===vi?' on':'');b.setAttribute('aria-label','Show '+T(c,k));b.innerHTML='<span class="im"><img src="https://i.ytimg.com/vi/'+x+'/hqdefault.jpg" alt="" loading="lazy"></span><span class="n">Video 0'+(k+1)+'</span>';b.onclick=function(){vi=k;render()};th.appendChild(b)})}
-$('vprev').onclick=function(){var n=C[ci].ids.length;vi=(vi-1+n)%n;render()};$('vnext').onclick=function(){var n=C[ci].ids.length;vi=(vi+1)%n;render()};
+function pick(a,b){ci=a;vi=b;pg=Math.floor(F.findIndex(function(x){return x.c===a&&x.v===b})/per());render()}
+function render(){var c=C[ci],id=c.ids[vi],title=T(c,vi),P=per(),pages=Math.ceil(F.length/P);if(pg>=pages)pg=pages-1;
+var t=$('ctabs');t.innerHTML='';C.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k===ci);b.innerHTML=IC[x.i]+'<span>'+x.n+' ('+x.ids.length+')</span>';b.onclick=function(){pick(k,0)};t.appendChild(b)});
+player(id,title);$('fk').textContent='FEATURED VIDEO '+(vi+1)+' / '+c.ids.length;$('ft').textContent=title;$('fd').textContent=c.d;$('fb').textContent=c.b;$('fy').href='https://youtube.com/shorts/'+id;
+var s=$('sidel');s.innerHTML='';C.forEach(function(x,k){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=x.n+' — '+x.ids.length+' videos';if(k===ci)b.setAttribute('aria-current','true');b.onclick=function(){pick(k,0)};li.appendChild(b);s.appendChild(li)});
+var th=$('vthumbs');th.innerHTML='';F.slice(pg*P,pg*P+P).forEach(function(x){var b=document.createElement('button');b.type='button';b.className='vt'+(x.c===ci&&x.v===vi?' on':'');b.setAttribute('aria-label','Show '+T(C[x.c],x.v));b.innerHTML='<span class="im"><img src="'+thumb(x.id)+'" alt="" loading="lazy"><span class="pb"></span></span><span class="n">Video '+N(x.v)+'</span><span class="c">'+C[x.c].n+'</span>';b.onclick=function(){pick(x.c,x.v);$('vwrap').scrollIntoView({block:'nearest',behavior:'smooth'})};th.appendChild(b)});
+var d=$('bdots');d.innerHTML='';for(var k=0;k<pages;k++)(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Page '+(k+1));if(k===pg)b.setAttribute('aria-current','true');b.onclick=function(){pg=k;render()};d.appendChild(b)})(k)}
+$('bprev').onclick=function(){var n=Math.ceil(F.length/per());pg=(pg-1+n)%n;render()};$('bnext').onclick=function(){var n=Math.ceil(F.length/per());pg=(pg+1)%n;render()};
+$('vall').onclick=function(){$('vbrowse').scrollIntoView({behavior:'smooth',block:'start'})};
+var lp=per();window.addEventListener('resize',function(){if(per()!==lp){lp=per();pick(ci,vi)}});
 render()})();
 </script>
 
