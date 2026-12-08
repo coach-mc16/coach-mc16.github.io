@@ -220,6 +220,52 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 @media (max-width:1000px){.fgrid{grid-template-columns:minmax(0,250px) 1fr}.side{grid-column:1/-1;border-left:0;border-top:1px solid #d5dcf0;padding:18px 0 0}.vthumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:700px){.fgrid{grid-template-columns:1fr}.vwrap{max-width:240px;margin:0 auto}.two2{grid-template-columns:1fr}.vthumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* automation */
+.auto{scroll-margin-top:64px}
+.auto .cey{display:inline-block;border:1px solid #c5cdf3;background:#e4e9fb;color:var(--blue);border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 14px}
+.auto h2{margin:12px 0 8px}
+.auto .asub{font-size:15px;color:var(--muted);max-width:66ch;margin:8px 0 22px}
+.acase{background:#fff;border:1px solid #d5dcf0;border-radius:22px;padding:clamp(18px,2.8vw,32px);margin-bottom:26px;box-shadow:0 6px 24px rgba(15,23,41,.06)}
+.acase .k{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.acase h3{font-size:clamp(24px,3.2vw,34px);font-weight:800;letter-spacing:-.02em;margin:8px 0 4px}
+.acase .loc{font-size:14px;color:var(--muted);margin-bottom:18px}
+.am{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.am div{border:1px solid #d5dcf0;border-radius:14px;padding:14px 16px;font-size:12px;color:var(--muted);background:#f7f8fe}
+.am b{display:block;font-size:clamp(22px,2.8vw,30px);font-weight:800;color:var(--blue);letter-spacing:-.02em;margin-bottom:2px}
+.aflow{margin:16px 0;background:#e4e9fb;color:#2338b8;border-radius:12px;font-weight:800;font-size:14px;padding:13px 16px}
+.atabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.atabs button{background:#fff;color:var(--navy);border:1px solid #d5dcf0;border-radius:999px;font:700 13px var(--font);padding:9px 15px;cursor:pointer}
+.atabs button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.afeat{border:1px solid #d5dcf0;border-radius:18px;padding:clamp(14px,2.2vw,22px)}
+.agrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(18px,2.6vw,32px);align-items:start}
+.aimg{display:block;width:100%;padding:0;border:1px solid #d5dcf0;border-radius:12px;overflow:hidden;background:#f4f5fa;cursor:zoom-in}
+.aimg img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain}
+.ainfo .badge{display:inline-block;background:#d9e0ff;color:#1d2a8f;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em;padding:5px 11px}
+.ainfo h4{font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em;line-height:1.15;margin:12px 0 8px}
+.ainfo>p{font-size:14px;color:var(--muted)}
+.ainfo hr{border:0;border-top:1px solid #d5dcf0;margin:16px 0}
+.ainfo .l{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--muted);margin-top:12px}
+.ainfo .v{font-size:14px;font-weight:600;margin-top:2px}
+.ainfo .zoom{margin-top:18px;background:#fff;border:2px solid var(--blue);color:var(--blue);border-radius:999px;font:800 13px var(--font);padding:10px 20px;cursor:pointer}
+.ainfo .zoom:hover{background:var(--blue);color:#fff}
+.anav{display:flex;align-items:center;justify-content:space-between;margin-top:16px;font-size:13px;font-weight:700}
+.anav button{background:#fff;border:1px solid #cfd6ee;border-radius:999px;font:700 13px var(--font);padding:9px 18px;cursor:pointer;color:var(--navy)}
+.anav button:hover{border-color:var(--blue);color:var(--blue)}
+.acase h5{font-size:18px;font-weight:800;margin:22px 0 12px}
+.athumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.at{padding:0;border:2px solid #d5dcf0;border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;text-align:left;font:700 12px var(--font);color:var(--navy)}
+.at.on{border-color:var(--blue);background:var(--blue);color:#fff}
+.at .im{display:block;aspect-ratio:16/10;background:#eef1fb;overflow:hidden}
+.at img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+.at .n{display:block;padding:7px 9px;line-height:1.25}
+.auto button:focus-visible,.auto dialog button:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.adlg{width:min(96vw,1500px);max-height:94vh;border:0;border-radius:14px;padding:14px;background:#fff}
+.adlg::backdrop{background:rgba(15,23,41,.9)}
+.adlg img{display:block;max-width:100%;max-height:82vh;margin:10px auto 0;object-fit:contain}
+.adlg .cl{background:var(--lime);color:var(--navy);border:0;border-radius:999px;font:800 12px var(--font);letter-spacing:.06em;padding:10px 16px;cursor:pointer}
+.auto .anote{font-size:11px;color:var(--muted);max-width:90ch;margin-top:6px}
+@media (max-width:860px){.agrid{grid-template-columns:1fr}.am{grid-template-columns:1fr 1fr}}
+
 /* contact */
 .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .contact h1{font-size:clamp(38px,6vw,64px);margin-bottom:22px}
@@ -256,7 +302,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 <nav><div class="wrap">
   <a class="logo" href="#top">COACH<span>MC</span></a>
   <ul>
-    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li><li><a href="#creative">Creative</a></li>
+    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li><li><a href="#creative">Creative</a></li><li><a href="#automation">Automation</a></li>
     <li><a href="#brands">Brands</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -293,7 +339,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
   <div class="cards">
     <a class="card" href="#proof"><div class="num">01</div><h3>Paid social</h3><p>Meta &amp; TikTok Ads, hook testing, budget allocation, scaling, and health and wellness ad compliance.</p><span class="go">SEE THE PROOF →</span></a>
     <a class="card" href="#creative"><div class="num">02</div><h3>AI creative</h3><p>Google Flow video ads, CapCut editing, short-form content and complete ad copy packages.</p><span class="go">SEE THE WORK →</span></a>
-    <a class="card" href="#work-3"><div class="num">03</div><h3>CRM &amp; automation</h3><p>GoHighLevel, Klaviyo and Botcake: SMS, email, chatbots and instant lead follow-up.</p><span class="go">SEE THE WORK →</span></a>
+    <a class="card" href="#automation"><div class="num">03</div><h3>CRM &amp; automation</h3><p>GoHighLevel, Klaviyo and Botcake: SMS, email, chatbots and instant lead follow-up.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-1"><div class="num">04</div><h3>E-commerce &amp; web</h3><p>Shopify customization, product pages, bundles, SEO audits, HTML and PHP.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#work-1"><div class="num">05</div><h3>Social media</h3><p>Content calendars, Metricool scheduling, Facebook, Instagram, TikTok and YouTube Shorts.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#journey"><div class="num">06</div><h3>Marketing leadership</h3><p>Campaign optimization, team management, budget control and ROI tracking.</p><span class="go">SEE THE JOURNEY →</span></a>
@@ -436,6 +482,61 @@ $('bprev').onclick=function(){var n=Math.ceil(F.length/per());pg=(pg-1+n)%n;rend
 
 var lp=per();window.addEventListener('resize',function(){if(per()!==lp){lp=per();pick(ci,vi)}});
 render()})();
+</script>
+
+<section class="light auto" id="automation" style="padding-top:0"><div class="wrap">
+  <span class="cey">03 / CRM &amp; AUTOMATION</span>
+  <h2>Connected Systems. <span class="blue">Smarter Automation.</span></h2>
+  <p class="asub">Two independent proof galleries across international CRM integration and Philippine e-commerce operations.</p>
+  <div class="acase" id="crm-us">
+    <div class="k">CASE STUDY 01 / UNITED STATES · 11 SCREENSHOTS</div><h3>US CRM &amp; API Automation</h3><div class="loc">United States • Healthcare and service-business systems</div>
+    <div class="am"><div><b>16</b>Published workflows shown</div><div><b>1,506</b>Phase 1 enrollments</div><div><b>1,171</b>Nurture enrollments</div><div><b>3,147</b>B2B opportunities displayed</div></div><div class="aflow">Google Sheets → Apps Script → GoHighLevel → Email / SMS</div>
+    <div class="atabs" role="group" aria-label="Filter proof by platform"></div>
+    <div class="afeat"><div class="agrid">
+      <button type="button" class="aimg" aria-label="Enlarge screenshot"><img alt=""></button>
+      <div class="ainfo"><span class="badge"></span><h4></h4><p></p><hr>
+        <div class="l">PLATFORM</div><div class="v pf"></div>
+        <div class="l">MY ROLE</div><div class="v" style="font-weight:500">System configuration, workflow development, integration and operational monitoring.</div>
+        <button type="button" class="zoom">Enlarge actual proof ↗</button></div>
+    </div>
+    <div class="anav"><button type="button" class="pv">‹ Previous</button><span class="pos"></span><button type="button" class="nx">Next ›</button></div></div>
+    <h5>Browse proof collection</h5><div class="athumbs"></div>
+  </div>
+  <div class="acase" id="crm-ph">
+    <div class="k">CASE STUDY 02 / PHILIPPINES · 9 SCREENSHOTS</div><h3>Philippine E-commerce Automation</h3><div class="loc">Philippines • Messenger sales automation and order operations</div>
+    <div class="am"><div><b>9,539</b>Orders in largest POS snapshot</div><div><b>6,407</b>Delivered in that snapshot</div><div><b>₱5.01M+</b>Displayed COD order value</div><div><b>690</b>Successful promo messages</div></div><div class="aflow">Messenger → Botcake AI → Order intake → Pancake POS → Fulfillment</div>
+    <div class="atabs" role="group" aria-label="Filter proof by platform"></div>
+    <div class="afeat"><div class="agrid">
+      <button type="button" class="aimg" aria-label="Enlarge screenshot"><img alt=""></button>
+      <div class="ainfo"><span class="badge"></span><h4></h4><p></p><hr>
+        <div class="l">PLATFORM</div><div class="v pf"></div>
+        <div class="l">MY ROLE</div><div class="v" style="font-weight:500">System configuration, workflow development, integration and operational monitoring.</div>
+        <button type="button" class="zoom">Enlarge actual proof ↗</button></div>
+    </div>
+    <div class="anav"><button type="button" class="pv">‹ Previous</button><span class="pos"></span><button type="button" class="nx">Next ›</button></div></div>
+    <h5>Browse proof collection</h5><div class="athumbs"></div>
+  </div>
+  <p class="anote">Client identity and customer information concealed in all screenshots. Historical snapshots; enrollment and order counts may overlap. COD values are not verified collected revenue. AI reply configuration is not independently verified uptime.</p>
+</div>
+<dialog class="adlg" id="adlg"><button type="button" class="cl" id="adx">CLOSE ✕</button><img alt=""></dialog></section>
+
+<script>
+(function(){var US=[{"cat": "Google Sheets", "title": "Campaign start / hold control", "desc": "Start and hold selections control campaign enrollment.", "img": "crm-us-01"}, {"cat": "Google Sheets", "title": "Contact synchronization", "desc": "Sync status, consent checks and channel tracking.", "img": "crm-us-02"}, {"cat": "Google Sheets", "title": "Custom automation menu", "desc": "Batch synchronization, SMS tagging and opt-out checks.", "img": "crm-us-03"}, {"cat": "Apps Script", "title": "API integration", "desc": "Custom functions for synchronization, tags and opt-out checks.", "img": "crm-us-04"}, {"cat": "GoHighLevel", "title": "Published workflow library", "desc": "16 published workflows shown; Phase 1: 1,506 enrollments; nurture: 1,171.", "img": "crm-us-05"}, {"cat": "GoHighLevel", "title": "Multi-phase nurture system", "desc": "Published workflow inventory and enrollment monitoring.", "img": "crm-us-06"}, {"cat": "GoHighLevel", "title": "Week-one email and SMS workflow", "desc": "Timed email delivery and conditional SMS consent checks.", "img": "crm-us-07"}, {"cat": "GoHighLevel", "title": "Holiday email and SMS automation", "desc": "Tag trigger, do-not-email condition and SMS check.", "img": "crm-us-08"}, {"cat": "GoHighLevel", "title": "SMS template library", "desc": "Reusable campaign, opt-in and auto-reply snippets.", "img": "crm-us-09"}, {"cat": "GoHighLevel", "title": "B2B sales pipeline", "desc": "3,147 opportunities displayed; qualification, appointments and reactivation.", "img": "crm-us-10"}, {"cat": "Email", "title": "Delivered HTML nurture email", "desc": "Personalized email design and consultation CTA.", "img": "crm-us-11"}];var PH=[{"cat": "Botcake", "title": "AI Messenger sales assistant", "desc": "Custom instructions, product FAQs and order intake preview.", "img": "crm-ph-01"}, {"cat": "Botcake", "title": "Messenger promotion flow", "desc": "697 recipients, 690 successful sends, 682 reads, 10 phone numbers submitted.", "img": "crm-ph-02"}, {"cat": "Botcake", "title": "Timed chatbot follow-ups", "desc": "Eight follow-up flows shown, from 45 minutes to 23 hours.", "img": "crm-ph-03"}, {"cat": "Pancake POS", "title": "Order dashboard 01", "desc": "2,173 orders; 1,537 delivered; ₱1,207,926 displayed COD.", "img": "crm-ph-04"}, {"cat": "Pancake POS", "title": "Order dashboard 02", "desc": "9,539 orders; 6,407 delivered; ₱5,019,097 displayed COD.", "img": "crm-ph-05"}, {"cat": "Pancake POS", "title": "Order dashboard 03", "desc": "1,574 orders; 1,116 delivered; ₱925,905 displayed COD.", "img": "crm-ph-06"}, {"cat": "Pancake POS", "title": "Order dashboard 04", "desc": "2,017 orders; 1,392 delivered; ₱1,092,409 displayed COD.", "img": "crm-ph-07"}, {"cat": "Pancake POS", "title": "Order dashboard 05", "desc": "6,790 orders; 5,150 delivered; ₱4,013,059 displayed COD.", "img": "crm-ph-08"}, {"cat": "Pancake POS", "title": "Order dashboard 06", "desc": "2,655 orders; 1,950 delivered; ₱1,510,822 displayed COD.", "img": "crm-ph-09"}];
+var dlg=document.getElementById('adlg'),dim=dlg.querySelector('img'),last;
+document.getElementById('adx').onclick=function(){dlg.close()};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',function(){if(last)last.focus()});
+function init(id,data){var r=document.getElementById(id),cat='All',ix=0,$=function(s){return r.querySelector(s)};
+var cats=['All'].concat(data.map(function(x){return x.cat}).filter(function(c,i,a){return a.indexOf(c)===i}));
+var vis=function(){return data.filter(function(x){return cat==='All'||x.cat===cat})};
+function zoom(from){var v=vis()[ix];last=from;dim.src='img/'+v.img+'.jpg';dim.alt=v.title;dlg.showModal()}
+function render(){var a=vis(),v=a[ix];var im=$('.aimg img');im.src='img/'+v.img+'.jpg';im.alt=v.title+' (screenshot, details concealed)';
+$('.badge').textContent='FEATURED PROOF '+(ix+1)+' / '+a.length;$('.ainfo h4').textContent=v.title;$('.ainfo>p').textContent=v.desc;$('.pf').textContent=v.cat;$('.pos').textContent=(ix+1)+' / '+a.length;
+var t=$('.atabs');t.innerHTML='';cats.forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c;b.setAttribute('aria-pressed',c===cat);b.onclick=function(){cat=c;ix=0;render()};t.appendChild(b)});
+var th=$('.athumbs');th.innerHTML='';a.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.className='at'+(i===ix?' on':'');b.setAttribute('aria-label','Show '+x.title);b.innerHTML='<span class="im"><img src="img/'+x.img+'-t.jpg" alt="" loading="lazy"></span><span class="n"></span>';b.querySelector('.n').textContent=x.title;b.onclick=function(){ix=i;render()};th.appendChild(b)})}
+$('.pv').onclick=function(){var n=vis().length;ix=(ix-1+n)%n;render()};$('.nx').onclick=function(){ix=(ix+1)%vis().length;render()};
+$('.aimg').onclick=function(){zoom(this)};$('.zoom').onclick=function(){zoom(this)};render()}
+init('crm-us',US);init('crm-ph',PH)})();
 </script>
 
 <section class="dark brands" id="brands"><div class="wrap">
