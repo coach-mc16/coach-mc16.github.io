@@ -38,6 +38,11 @@ nav ul a:hover{opacity:1;color:var(--lime)}
 
 /* hero */
 .hero{padding:64px 0 72px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(13,10,30,.97) 0%,rgba(13,10,30,.86) 38%,rgba(20,10,45,.55) 70%,rgba(20,10,45,.45) 100%),url(img/hero-bg.jpg) 70% 30%/cover no-repeat,#0d0a1e}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(139,92,246,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(139,92,246,.07) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,#000 0%,transparent 75%);-webkit-mask-image:linear-gradient(90deg,#000 0%,transparent 75%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:620px;height:620px;left:-180px;top:-220px;background:radial-gradient(circle,rgba(124,58,237,.28),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+@media(max-width:700px){.hero{background:linear-gradient(180deg,rgba(13,10,30,.72) 0%,rgba(13,10,30,.82) 45%,rgba(13,10,30,.95) 70%),url(img/hero-bg.jpg) 72% 0/auto 760px no-repeat,#0d0a1e}}
 .hero .grid{display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
 .hero h1{margin:22px 0 28px}
 .hero .name{font-size:26px;font-weight:700;letter-spacing:-.01em}
