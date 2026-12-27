@@ -309,7 +309,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
 <nav><div class="wrap">
   <a class="logo" href="#top">COACH<span>MC</span></a>
   <ul>
-    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li><li><a href="#creative">Creative</a></li><li><a href="#automation">Automation</a></li>
+    <li><a href="#profile">Profile</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#proof">Proof</a></li><li><a href="#creative">Creative</a></li><li><a href="#automation">Automation</a></li><li><a href="#web">Web</a></li>
     <li><a href="#brands">Brands</a></li><li><a href="#journey">Journey</a></li><li><a href="#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -348,7 +348,7 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
     <a class="card" href="#proof"><div class="num">01</div><h3>Paid social</h3><p>Meta &amp; TikTok Ads, hook testing, budget allocation, scaling, and health and wellness ad compliance.</p><span class="go">SEE THE PROOF →</span></a>
     <a class="card" href="#creative"><div class="num">02</div><h3>AI creative</h3><p>Google Flow video ads, CapCut editing, short-form content and complete ad copy packages.</p><span class="go">SEE THE WORK →</span></a>
     <a class="card" href="#automation"><div class="num">03</div><h3>CRM &amp; automation</h3><p>GoHighLevel, Klaviyo and Botcake: SMS, email, chatbots and instant lead follow-up.</p><span class="go">SEE THE WORK →</span></a>
-    <div class="card soon"><div class="num">04</div><h3>E-commerce &amp; web</h3><p>Shopify customization, product pages, bundles, SEO audits, HTML and PHP.</p><span class="go">SAMPLES COMING SOON</span></div>
+    <a class="card" href="#web"><div class="num">04</div><h3>E-commerce &amp; web</h3><p>Shopify customization, product pages, bundles, SEO audits, HTML and PHP.</p><span class="go">SEE THE WORK →</span></a>
     <div class="card soon"><div class="num">05</div><h3>Social media</h3><p>Content calendars, Metricool scheduling, Facebook, Instagram, TikTok and YouTube Shorts.</p><span class="go">SAMPLES COMING SOON</span></div>
     <a class="card" href="#journey"><div class="num">06</div><h3>Marketing leadership</h3><p>Campaign optimization, team management, budget control and ROI tracking.</p><span class="go">SEE THE JOURNEY →</span></a>
   </div>
@@ -544,8 +544,45 @@ var t=$('.atabs');t.innerHTML='';cats.forEach(function(c){var b=document.createE
 var th=$('.athumbs');th.innerHTML='';a.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.className='at'+(i===ix?' on':'');b.setAttribute('aria-label','Show '+x.title);b.innerHTML='<span class="im"><img src="img/'+x.img+'-t.jpg" alt="" loading="lazy"></span><span class="n"></span>';b.querySelector('.n').textContent=x.title;b.onclick=function(){ix=i;render()};th.appendChild(b)})}
 $('.pv').onclick=function(){var n=vis().length;ix=(ix-1+n)%n;render()};$('.nx').onclick=function(){ix=(ix+1)%vis().length;render()};
 $('.aimg').onclick=function(){zoom(this)};$('.zoom').onclick=function(){zoom(this)};render()}
-init('crm-us',US);init('crm-ph',PH)})();
+init('crm-us',US);init('crm-ph',PH);
+document.addEventListener('DOMContentLoaded',function(){init('web-us',[{"cat": "Shopify", "title": "Product page with pack selector", "desc": "Buy box with 1, 3 and 4-bottle offers, an other-quantity menu, and one-time or subscribe & save pricing.", "img": "web-us-01"}, {"cat": "Shopify", "title": "Mobile buy box", "desc": "The same offer on a phone: pack choice first, purchase option next.", "img": "web-us-02"}, {"cat": "Landing page", "title": "Bundle landing page", "desc": "Redesigned hero used as an ad landing page: benefits, price comparison and one clear add-to-cart button.", "img": "web-us-03"}, {"cat": "Shopify", "title": "Product catalog", "desc": "Collection grid with compare-at prices and a subscribe option on each card.", "img": "web-us-04"}, {"cat": "Shopify", "title": "Bundle finder quiz", "desc": "Three-question quiz that sends shoppers to a matching bundle.", "img": "web-us-05"}, {"cat": "Restaurant site", "title": "Restaurant homepage", "desc": "Cream, maroon and gold redesign with meal prep and event booking as the main actions.", "img": "web-us-06"}, {"cat": "Restaurant site", "title": "Services overview", "desc": "Seven service lines in one row, each linking to its own section or page.", "img": "web-us-07"}, {"cat": "Restaurant site", "title": "Meal prep plans", "desc": "Weekly plan cards with pricing, inclusions and a clear choose-plan button.", "img": "web-us-08"}]);init('web-ph',[{"cat": "Landing page", "title": "Training landing page", "desc": "Registration page for a paid live training, written for Filipino online sellers.", "img": "web-ph-01"}, {"cat": "Member portal", "title": "Member login", "desc": "Entry to the private portal with training dashboard, recordings and resources.", "img": "web-ph-02"}])})})();
 </script>
+
+<section class="light auto" id="web" style="padding-top:0"><div class="wrap">
+  <span class="cey">04 / E-COMMERCE &amp; WEB</span>
+  <h2>Stores and Sites. <span class="blue">Built to Sell.</span></h2>
+  <p class="asub">Real pages from live websites: Shopify store work and a restaurant site for US clients, plus my own PHP training platform.</p>
+  <div class="acase" id="web-us">
+    <div class="k">CASE STUDY 01 / UNITED STATES · 8 SCREENSHOTS</div><h3>Shopify Store &amp; Restaurant Website</h3><div class="loc">United States • Supplement e-commerce and hospitality</div>
+    <div class="am"><div><b>18</b>Products with search-ready product data (schema)</div><div><b>7</b>Goal-based collections created</div><div><b>10%</b>Subscribe &amp; save option on product pages</div><div><b>3</b>Pack options in the product buy box</div></div><div class="aflow">Ad click → Landing page → Pack or bundle → Subscribe &amp; save → Checkout</div>
+    <div class="atabs" role="group" aria-label="Filter samples by type"></div>
+    <div class="afeat"><div class="agrid">
+      <button type="button" class="aimg" aria-label="Enlarge screenshot"><img alt=""></button>
+      <div class="ainfo"><span class="badge"></span><h4></h4><p></p><hr>
+        <div class="l">TYPE</div><div class="v pf"></div>
+        <div class="l">MY ROLE</div><div class="v" style="font-weight:500">Page design direction, theme and front-end customization, offer setup and SEO fixes.</div>
+        <button type="button" class="zoom">Enlarge screenshot ↗</button></div>
+    </div>
+    <div class="anav"><button type="button" class="pv">‹ Previous</button><span class="pos"></span><button type="button" class="nx">Next ›</button></div></div>
+    <h5>Browse samples</h5><div class="athumbs"></div>
+  </div>
+  <div class="acase" id="web-ph">
+    <div class="k">CASE STUDY 02 / PHILIPPINES · 2 SCREENSHOTS</div><h3>ECOM AI MASTERY Platform</h3><div class="loc">Philippines • My own brand, built with PHP and MySQL</div>
+    <div class="am"><div><b>PHP</b>Custom build with a MySQL database</div><div><b>14</b>Database tables in the member portal</div><div><b>8</b>Course modules</div><div><b>1</b>Admin CMS for lessons and approvals</div></div><div class="aflow">Landing page → Registration → Payment approval → Member portal</div>
+    <div class="atabs" role="group" aria-label="Filter samples by type"></div>
+    <div class="afeat"><div class="agrid">
+      <button type="button" class="aimg" aria-label="Enlarge screenshot"><img alt=""></button>
+      <div class="ainfo"><span class="badge"></span><h4></h4><p></p><hr>
+        <div class="l">TYPE</div><div class="v pf"></div>
+        <div class="l">MY ROLE</div><div class="v" style="font-weight:500">Owner. Planning, design direction, build and content.</div>
+        <button type="button" class="zoom">Enlarge screenshot ↗</button></div>
+    </div>
+    <div class="anav"><button type="button" class="pv">‹ Previous</button><span class="pos"></span><button type="button" class="nx">Next ›</button></div></div>
+    <h5>Browse samples</h5><div class="athumbs"></div>
+    <a class="ybtn" href="https://ecomaimastery.online/" target="_blank" rel="noopener">Visit the live site ↗</a>
+  </div>
+  <p class="anote">Client names, logos and contact details are concealed. Screenshots taken December 2026; live pages, prices and offers may change.</p>
+</div></section>
 
 <section class="dark brands" id="brands"><div class="wrap">
   <h2>Brands I <span class="lime">built myself.</span></h2>
