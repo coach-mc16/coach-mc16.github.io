@@ -90,6 +90,32 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(47,76,255,.1
 .case p{font-size:14px;color:#3b4560;line-height:1.55}
 .case .samples{margin-top:auto;border-top:1px dashed #cfd6ea;padding-top:12px;font-size:12px;color:var(--muted)}
 
+/* sine ai originals highlight */
+.sine{padding-top:0;scroll-margin-top:64px}
+.sbox{background:radial-gradient(120% 90% at 85% 0%,#4a2c08 0%,#1d1206 45%,#0c0805 100%);color:#fff;border:1px solid #7a5520;border-radius:26px;padding:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+.sbox .now{display:inline-block;background:#f0c46a;color:#1d1206;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.06em;padding:7px 14px}
+.sbox .sid{display:flex;align-items:center;gap:16px;margin:18px 0 14px}
+.sbox .sid img{width:92px;height:92px;border-radius:50%;border:2px solid #f0c46a;flex:none}
+.sbox h2{font-size:clamp(28px,3.6vw,42px);line-height:1.05;margin:0}
+.sbox .sl{font-weight:700;font-size:17px;color:#f6d590;margin-bottom:10px}
+.sbox p{font-size:15px;line-height:1.6;color:#eee3d2}
+.sbox ul.sf{list-style:none;display:grid;gap:8px;margin:16px 0 20px;font-size:14px;color:#eee3d2}
+.sbox ul.sf b{color:#f6d590}
+.slinks{display:flex;flex-wrap:wrap;gap:10px}
+.slinks a{border:1px solid #b98a3c;color:#f6d590;border-radius:999px;font-size:13px;font-weight:800;padding:10px 18px}
+.slinks a:first-child{background:#f0c46a;color:#1d1206;border-color:#f0c46a}
+.slinks a:hover{border-color:#fff}
+.sfilms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sfilm .sv{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:1px solid #7a5520;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.sfilm .sv img,.sfilm .sv iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.sfilm .sv .pb{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(12,8,5,.65);border:2px solid #fff}
+.sfilm .sv .pb:after{content:"";position:absolute;left:15px;top:11px;border-left:13px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.sfilm b{display:block;font-size:14px;line-height:1.3;margin-top:10px}
+.sfilm span.d{display:block;font-size:12.5px;line-height:1.45;color:#d9cbb5;margin-top:3px}
+.sbox a:focus-visible,.sbox button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:1000px){.sbox{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.sbox{padding:24px 18px}.sfilms{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.sfilm{flex:0 0 58%;scroll-snap-align:start}}
+
 /* brands */
 .brands h2{margin-bottom:12px}
 .brands .intro{font-size:16px;opacity:.8;margin-bottom:34px;max-width:60ch}
@@ -440,6 +466,21 @@ $('mainb').onclick=function(){open('img/'+D[i].img+'.jpg',D[i].title+' — Ads M
 document.querySelectorAll('.main[data-full]').forEach(function(b){b.onclick=function(){open(b.dataset.full,b.dataset.cap,b)}});
 lb.addEventListener('click',function(e){if(e.target!==im)close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close()})})();
+</script>
+
+<section class="light sine" id="sine"><div class="wrap"><div class="sbox">
+  <div>
+    <span class="now">NOW BUILDING / MY OWN PAGE</span>
+    <div class="sid"><img src="img/sine-logo.jpg" alt="SINE AI Originals logo" width="92" height="92"><h2>SINE AI Originals</h2></div>
+    <div class="sl">Original Filipino dramas, made with AI.</div>
+    <p>My own short-drama page. Each new film tells a complete story in about two minutes, and I run the whole process, from the first idea to the published post.</p>
+    <ul class="sf"><li><b>Story:</b> concept, script, characters and dialogue</li><li><b>Production:</b> AI scenes in Google Flow, edit and captions in CapCut</li><li><b>Publishing:</b> posters, captions and scheduling across platforms</li></ul>
+    <div class="slinks"><a href="https://www.facebook.com/SineAIOriginals" target="_blank" rel="noopener">Follow on Facebook ↗</a><a href="https://www.instagram.com/sine.ai.originals/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@sineaioriginals" target="_blank" rel="noopener">TikTok ↗</a></div>
+  </div>
+  <div class="sfilms"><div class="sfilm"><button type="button" class="sv" data-id="h-wL-dY5QvE" data-t="Para sa Pamilya Lang" aria-label="Play Para sa Pamilya Lang"><img src="https://i.ytimg.com/vi/h-wL-dY5QvE/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/h-wL-dY5QvE/hqdefault.jpg'"><span class="pb"></span></button><b>Para sa Pamilya Lang</b><span class="d">For the Family: a sister made to eat in the kitchen, until an old notebook is opened.</span></div><div class="sfilm"><button type="button" class="sv" data-id="XnjZIUjU-fI" data-t="Ang Sobreng Hindi Binuksan" aria-label="Play Ang Sobreng Hindi Binuksan"><img src="https://i.ytimg.com/vi/XnjZIUjU-fI/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/XnjZIUjU-fI/hqdefault.jpg'"><span class="pb"></span></button><b>Ang Sobreng Hindi Binuksan</b><span class="d">The Unopened Envelope: she leaves a tricycle driver without knowing what he left her.</span></div><div class="sfilm"><button type="button" class="sv" data-id="x3Hvqg6zLoE" data-t="BANGON, EP 1 Part 1" aria-label="Play BANGON, EP 1 Part 1"><img src="https://i.ytimg.com/vi/x3Hvqg6zLoE/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/x3Hvqg6zLoE/hqdefault.jpg'"><span class="pb"></span></button><b>BANGON, EP 1 Part 1</b><span class="d">Rise: a newcomer to Manila is mocked on his first day. With Size Up Coffee.</span></div></div>
+</div></div></section>
+<script>
+document.querySelectorAll('#sine .sv').forEach(function(b){b.onclick=function(){var w=document.createElement('div');w.className='sv';var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&playsinline=1';f.title=b.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.appendChild(f);b.replaceWith(w)}});
 </script>
 
 <section class="light creative" id="creative" style="padding-top:0"><div class="wrap">
