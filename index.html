@@ -395,10 +395,10 @@ footer{background:var(--navy);color:#fff;opacity:.9;padding:22px 0;font-size:11p
       <div><div class="lbl">TOOLS</div><p>PHP, AI video, Meta Ads, Botcake, Pancake POS</p></div>
       <div class="samples has"><div class="lbl">SEE THE SAMPLES</div><div class="slk"><a href="#web-ph">Platform screenshots →</a><a href="https://ecomaimastery.online/" target="_blank" rel="noopener">Visit the live site ↗</a></div></div></div></article>
     <article class="case" id="work-3"><div class="head b">03 &nbsp;·&nbsp; MOVING / TEXAS</div><div class="body">
-      <h3>Instant lead follow-up for a Texas moving company</h3>
-      <div><div class="lbl">WHAT I BUILT</div><p>Automated SMS and email workflows that respond to new leads immediately, plus occasional outreach support.</p></div>
-      <div><div class="lbl">TOOLS</div><p>GoHighLevel, SMS and email automation</p></div>
-      <div class="samples">Samples: coming soon</div></div></article>
+      <h3>Automated SMS follow-up for a Texas moving company</h3>
+      <div><div class="lbl">WHAT I BUILT</div><p>A CRM sheet that texts realtors and home sellers in timed sequences, logs every reply and handles opt-outs, plus outreach support.</p></div>
+      <div><div class="lbl">TOOLS</div><p>Google Sheets, Apps Script, RingCentral API</p></div>
+      <div class="samples has"><div class="lbl">SEE THE SAMPLES</div><div class="slk"><a href="#crm-tx">SMS outreach system →</a></div></div></div></article>
   </div>
 </div></section>
 
@@ -537,7 +537,7 @@ render()})();
 <section class="light auto" id="automation" style="padding-top:0"><div class="wrap">
   <span class="cey">03 / CRM &amp; AUTOMATION</span>
   <h2>Connected Systems. <span class="blue">Smarter Automation.</span></h2>
-  <p class="asub">Two independent proof galleries across international CRM integration and Philippine e-commerce operations.</p>
+  <p class="asub">Three proof galleries: US CRM integration, Philippine e-commerce operations, and SMS outreach for a Texas moving company.</p>
   <div class="acase" id="crm-us">
     <div class="k">CASE STUDY 01 / UNITED STATES · 11 SCREENSHOTS</div><h3>US CRM &amp; API Automation</h3><div class="loc">United States • Healthcare and service-business systems</div>
     <div class="am"><div><b>16</b>Published workflows shown</div><div><b>1,506</b>Phase 1 enrollments</div><div><b>1,171</b>Nurture enrollments</div><div><b>3,147</b>B2B opportunities displayed</div></div><div class="aflow">Google Sheets → Apps Script → GoHighLevel → Email / SMS</div>
@@ -566,6 +566,20 @@ render()})();
     <div class="anav"><button type="button" class="pv">‹ Previous</button><span class="pos"></span><button type="button" class="nx">Next ›</button></div></div>
     <h5>Browse proof collection</h5><div class="athumbs"></div>
   </div>
+  <div class="acase" id="crm-tx">
+    <div class="k">CASE STUDY 03 / TEXAS, UNITED STATES · 4 SCREENSHOTS</div><h3>Moving Company SMS Outreach System</h3><div class="loc">United States • Realtor and home seller follow-up</div>
+    <div class="am"><div><b>3,625</b>Texts sent, Oct 15 to Dec 28, 2026</div><div><b>980</b>Contacts in one CRM sheet</div><div><b>7</b>Message templates across two sequences</div><div><b>3 → 1</b>Old outreach sheets merged into one</div></div><div class="aflow">Google Sheets → Apps Script → RingCentral SMS → Reply check → CRM stage update</div>
+    <div class="atabs" role="group" aria-label="Filter proof by platform"></div>
+    <div class="afeat"><div class="agrid">
+      <button type="button" class="aimg" aria-label="Enlarge screenshot"><img alt=""></button>
+      <div class="ainfo"><span class="badge"></span><h4></h4><p></p><hr>
+        <div class="l">PLATFORM</div><div class="v pf"></div>
+        <div class="l">MY ROLE</div><div class="v" style="font-weight:500">CRM structure, Apps Script and RingCentral setup, message sequences, testing and settings.</div>
+        <button type="button" class="zoom">Enlarge actual proof ↗</button></div>
+    </div>
+    <div class="anav"><button type="button" class="pv">‹ Previous</button><span class="pos"></span><button type="button" class="nx">Next ›</button></div></div>
+    <h5>Browse proof collection</h5><div class="athumbs"></div>
+  </div>
   <p class="anote">Client identity and customer information concealed in all screenshots. Historical snapshots; enrollment and order counts may overlap. COD values are not verified collected revenue. AI reply configuration is not independently verified uptime.</p>
 </div>
 <dialog class="adlg" id="adlg"><button type="button" class="cl" id="adx">CLOSE ✕</button><img alt=""></dialog></section>
@@ -586,7 +600,7 @@ var t=$('.atabs');t.innerHTML='';cats.forEach(function(c){var b=document.createE
 var th=$('.athumbs');th.innerHTML='';a.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.className='at'+(i===ix?' on':'');b.setAttribute('aria-label','Show '+x.title);b.innerHTML='<span class="im"><img src="img/'+x.img+'-t.jpg" alt="" loading="lazy"></span><span class="n"></span>';b.querySelector('.n').textContent=x.title;b.onclick=function(){ix=i;render()};th.appendChild(b)})}
 $('.pv').onclick=function(){var n=vis().length;ix=(ix-1+n)%n;render()};$('.nx').onclick=function(){ix=(ix+1)%vis().length;render()};
 $('.aimg').onclick=function(){zoom(this)};$('.zoom').onclick=function(){zoom(this)};render()}
-init('crm-us',US);init('crm-ph',PH);
+init('crm-us',US);init('crm-ph',PH);init('crm-tx',[{"cat": "Google Sheets", "title": "SMS follow-up sequences", "desc": "Separate message steps for realtors and sellers, each with its own delay and an opt-out line.", "img": "crm-tx-02"}, {"cat": "Google Sheets", "title": "Contact CRM", "desc": "Realtors and sellers in one list, with stage, auto-text switch, sequence step and last outcome.", "img": "crm-tx-01"}, {"cat": "RingCentral", "title": "Send and reply log", "desc": "Every preview, sent text and incoming reply is recorded, and matched replies go back to the contact.", "img": "crm-tx-03"}, {"cat": "Apps Script", "title": "RingCentral API integration", "desc": "Custom code sends texts on a schedule, checks the send window and stays off in test mode.", "img": "crm-tx-04"}]);
 document.addEventListener('DOMContentLoaded',function(){init('web-us',[{"cat": "Shopify", "title": "Product page with pack selector", "desc": "Buy box with 1, 3 and 4-bottle offers, an other-quantity menu, and one-time or subscribe & save pricing.", "img": "web-us-01"}, {"cat": "Shopify", "title": "Mobile buy box", "desc": "The same offer on a phone: pack choice first, purchase option next.", "img": "web-us-02"}, {"cat": "Landing page", "title": "Bundle landing page", "desc": "Redesigned hero used as an ad landing page: benefits, price comparison and one clear add-to-cart button.", "img": "web-us-03"}, {"cat": "Shopify", "title": "Product catalog", "desc": "Collection grid with compare-at prices and a subscribe option on each card.", "img": "web-us-04"}, {"cat": "Shopify", "title": "Bundle finder quiz", "desc": "Three-question quiz that sends shoppers to a matching bundle.", "img": "web-us-05"}, {"cat": "Restaurant site", "title": "Restaurant homepage", "desc": "Cream, maroon and gold redesign with meal prep and event booking as the main actions.", "img": "web-us-06"}, {"cat": "Restaurant site", "title": "Services overview", "desc": "Seven service lines in one row, each linking to its own section or page.", "img": "web-us-07"}, {"cat": "Restaurant site", "title": "Meal prep plans", "desc": "Weekly plan cards with pricing, inclusions and a clear choose-plan button.", "img": "web-us-08"}]);init('web-ph',[{"cat": "Landing page", "title": "Training landing page", "desc": "Registration page for a paid live training, written for Filipino online sellers.", "img": "web-ph-01"}, {"cat": "Package checkout", "title": "Choose a package", "desc": "Two one-time offers side by side: VIP Membership for self-learners and Premium Done-For-You for busy owners.", "img": "web-ph-03"}, {"cat": "Package checkout", "title": "VIP purchase form", "desc": "Step 1 of 3: buyer details, with the selected package, price and inclusions always in view.", "img": "web-ph-04"}, {"cat": "Package checkout", "title": "Premium purchase form", "desc": "The same checkout adapts its price, inclusions and colors to the package chosen.", "img": "web-ph-05"}, {"cat": "Member portal", "title": "Member login", "desc": "Entry to the private portal with training dashboard, recordings and resources.", "img": "web-ph-02"}]);init('social-us',[{"cat": "Content plan", "title": "Monthly content calendar", "desc": "Reels, image posts, Stories and drama episodes mapped by date, with a status for each day.", "img": "soc-us-01"}, {"cat": "Content plan", "title": "Reel scripts and captions", "desc": "Each video planned with a topic, a three-second hook, an outline, a caption and hashtags.", "img": "soc-us-02"}, {"cat": "Content plan", "title": "Story sequences", "desc": "Slide-by-slide Story sets built from each day's Reel, with polls and question prompts.", "img": "soc-us-03"}, {"cat": "Scheduling", "title": "One month in Metricool", "desc": "November schedule for a men's wellness page: Reels, carousels and Stories on Facebook and Instagram.", "img": "soc-us-04"}, {"cat": "Scheduling", "title": "Four-network publishing", "desc": "December schedule for a supplement page, going out to Facebook, Instagram, TikTok and YouTube.", "img": "soc-us-05"}, {"cat": "Carousel", "title": "Myth vs fact carousel", "desc": "Six-slide educational post for a telehealth page, ending with a question for comments.", "img": "soc-us-06"}, {"cat": "Carousel", "title": "Holiday wellness carousel", "desc": "Five slides from a December post for a men's wellness page, with one tip per slide.", "img": "soc-us-07"}, {"cat": "Reel covers", "title": "Drama series and short films", "desc": "Covers for a relationship series and three short films, written to stop the scroll.", "img": "soc-us-08"}])})})();
 </script>
 
